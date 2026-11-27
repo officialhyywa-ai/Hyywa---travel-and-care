@@ -1,0 +1,6 @@
+# Local-only files (not part of the live website)
+.claude/
+Hushara-Website.zip
+Hushara-Website.html
+# Add CNAME back once husharatravel.com DNS points to GitHub Pages
+CNAME

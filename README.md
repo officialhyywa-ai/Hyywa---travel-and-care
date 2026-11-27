@@ -1,16 +1,19 @@
 # Hyywa – Travel & Care
 
-Website for **hyywa.com**: Hyywa Holidays, Hyywa Care (medical tourism to Kerala), Hyywa Partners and Hyywa Academy.
+Website for **hyywa.com**, built on the original Hushara Travel Solutions site, renamed to Hyywa and extended with the new plan:
+Hyywa Holidays, Hyywa Care (medical travel to Kerala), Hyywa Partners (marketing) and Hyywa Academy (hospitality training).
 
-## Publish with GitHub Pages
-1. Repository **Settings → Pages**: source "Deploy from a branch", branch `main`, folder `/ (root)`.
-2. When you own hyywa.com: in Settings → Pages enter `hyywa.com` as the custom domain, and at your domain provider add four `A` records for `@` to
-   `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, and a `CNAME` record for `www` to `vistadesign-wq.github.io`.
-3. Back in **Settings → Pages**, tick **Enforce HTTPS** once the certificate is ready.
+## Pages
+Home (photo slideshow), Maldives, Kerala Tours, Kerala Backwaters, Munnar, India Tours, Medical Travel (Hyywa Care),
+Ayurveda, Sample Itineraries, Plan My Trip, Partners, Academy, Reviews, Travel Services, About, Contact, 404.
 
-## Files
-- `index.html`, `holidays.html`, `care.html`, `partners.html`, `academy.html`, `reviews.html`, `about.html`, `contact.html`, `404.html`
-- `assets/` – styles, script, logo, icons and photos (free Unsplash images; replace with your own any time)
-- `sitemap.xml`, `robots.txt` for search engines
+## Edit
+- Phone numbers: `assets/script.js` (CONFIG) – Maldives +960 736 0733, Kochi +91 92073 60733.
+- Design: `assets/style.css` (original) and `assets/hyywa.css` (new additions).
+- New features: `assets/hyywa.js` (trip planner, hospital filter, checklist, office clocks, enquiry forms).
+- Photos are free Unsplash images; search for "CHANGE IMAGE" in the .html files to swap them for your own.
 
-Enquiry forms open WhatsApp: Maldives +960 736 0733, Kochi +91 92073 60733.
+## Publish (GitHub Pages)
+Settings → Pages → Deploy from a branch → `main` / root. For hyywa.com add A records for `@` to
+185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153 and a CNAME for `www` to `officialhyywa-ai.github.io`,
+then enter `hyywa.com` under Settings → Pages and tick Enforce HTTPS.
