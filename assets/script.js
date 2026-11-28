@@ -159,3 +159,10 @@ if (yr) yr.textContent = new Date().getFullYear();
   });
   go(0); restart();
 })();
+
+// Home video: stay still for visitors who prefer reduced motion
+(function(){
+  const v = document.querySelector(".hero-video video");
+  if (!v) return;
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) { v.pause(); v.removeAttribute("autoplay"); }
+})();
