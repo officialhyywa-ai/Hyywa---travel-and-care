@@ -3,15 +3,16 @@
    ----------------------------------------------------------
    CHANGE PHONE NUMBERS HERE
    Use full international format, digits only (no +, spaces or dashes).
-   Maldives: Mohamed Rashid. Kochi: Abdul Samad.
+   Maldives: Mohamed Rashid. Kochi: Abdul Samad. Oman: Muscat office.
    ========================================================== */
 const CONFIG = {
   maldives: "9607360733",
-  kochi: "919207360733"   // Abdul Samad, Kochi office
+  kochi: "919207360733",  // Abdul Samad, Kochi office
+  oman: "96894892023"     // Oman office, Al Hosn Street, Quriyat, Muscat
 };
 
 function waNumber(office){
-  return (office === "kochi" && CONFIG.kochi) ? CONFIG.kochi : CONFIG.maldives;
+  return CONFIG[office] || CONFIG.maldives;
 }
 function waLink(office, text){
   return "https://wa.me/" + waNumber(office) + "?text=" + encodeURIComponent(text || "");
@@ -24,9 +25,6 @@ document.querySelectorAll(".js-wa").forEach(a => {
   a.rel = "noopener";
 });
 
-// Show the Kochi number once it is configured
-const kochiPhone = document.getElementById("kochiPhone");
-if (CONFIG.kochi && kochiPhone) kochiPhone.lastChild.textContent = " +" + CONFIG.kochi;
 
 // Highlight current page in the menu
 const page = document.body.dataset.page;
@@ -90,9 +88,9 @@ if (form) form.addEventListener("submit", e => {
     return;
   }
   const choice = form.interest.value;
-  const office = /^(Maldives|Itinerary - (Maldives|Thoddoo))/.test(choice) ? "maldives" : "kochi";
+  const office = /^Oman/.test(choice) ? "oman" : /^(Maldives|Itinerary - (Maldives|Thoddoo))/.test(choice) ? "maldives" : "kochi";
   const lines = [
-    "Hello Hushara Travel, I would like to make an enquiry.",
+    "Hello Hyywa, I would like to make an enquiry.",
     "",
     "Name: " + name,
     "Phone: " + phone,

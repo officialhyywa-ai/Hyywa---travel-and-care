@@ -1,0 +1,219 @@
+/* ==========================================================
+   HYYWA – PROFESSIONAL DESIGN LAYER
+   Loaded last on every page. Refines colours, typography,
+   buttons, cards and icons without changing page content.
+   Edit the colour tokens below to adjust the whole site.
+   ========================================================== */
+:root{
+  /* Brand colours taken from the HYYWA logo */
+  --teal-900:#0a1f3a;      /* deep navy (headings, footer) */
+  --teal:#0a2240;          /* logo navy */
+  --teal-600:#14466b;
+  --turq:#139a96;          /* logo teal, slightly deeper for contrast */
+  --hy-aqua:#139a96;
+  --turq-50:#eef6f5;
+  --sand:#f8f5ef;          /* warm ivory */
+  --sand-200:#ece4d4;
+  --gold:#b48a3c;          /* refined antique gold */
+  --gold-300:#d9b56a;
+  --ink:#1b2533;
+  --muted:#5d6878;
+  --line:#e6e2da;
+  --radius:10px;
+  --shadow:0 1px 2px rgba(10,31,58,.04),0 6px 20px rgba(10,31,58,.06);
+  --shadow-lg:0 2px 6px rgba(10,31,58,.05),0 24px 48px rgba(10,31,58,.12);
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+}
+
+/* ---------- Typography ---------- */
+body{font-family:var(--sans);color:var(--ink);font-size:16px;line-height:1.7;letter-spacing:.005em}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;letter-spacing:-.005em;color:var(--teal-900)}
+h3{font-weight:600}
+.section-head{margin-bottom:56px}
+.section-head h2{font-size:clamp(2.2rem,4.8vw,3.3rem);line-height:1.08;margin-bottom:16px}
+.section-head p{font-size:1.04rem;line-height:1.75}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:.72rem;font-weight:700;letter-spacing:.24em;color:var(--gold);margin-bottom:16px}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor;opacity:.8}
+.section-head .eyebrow::after{content:"";width:28px;height:1px;background:currentColor;opacity:.8}
+.card-body h3,.svc h3,.wing-card h3{font-size:1.5rem;line-height:1.2}
+.split h2,.medical-hero h2,.about-text h2{font-size:clamp(2.1rem,4.4vw,3rem);line-height:1.1}
+.sub-head h3{font-size:clamp(1.7rem,3.6vw,2.3rem)}
+
+/* ---------- Buttons ---------- */
+.btn{border-radius:4px;padding:15px 28px;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;box-shadow:none!important;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:18px;height:18px}
+.btn-gold{background:var(--gold);color:#fff}
+.btn-gold:hover{background:#9a7432}
+.btn-teal{background:var(--teal)}
+.btn-teal:hover{background:var(--teal-600)}
+.btn-wa{background:#1fae57}
+.btn-wa:hover{background:#178f47}
+.btn-outline{border:1px solid rgba(255,255,255,.7)}
+.btn-outline-dark{box-shadow:inset 0 0 0 1px var(--teal)!important}
+
+/* ---------- Header & navigation ---------- */
+.header.scrolled,.menu-open .header{background:rgba(255,255,255,.97);box-shadow:0 1px 0 var(--line),0 8px 24px rgba(10,31,58,.05)}
+.nav-links a,.drop-btn{border-radius:0!important;padding:8px 12px;font-size:.84rem;font-weight:600;letter-spacing:.04em;position:relative;background:none!important}
+.nav-links > li > a::after,.drop-btn::after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:1px;background:var(--gold-300);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav-links > li > a:hover::after,.nav-links > li > a.active::after,.drop-btn:hover::after,.has-drop.active-group .drop-btn::after{transform:scaleX(1)}
+.header.scrolled .nav-links > li > a::after,.header.scrolled .drop-btn::after{background:var(--gold)}
+.header.scrolled .nav-links a:hover,.header.scrolled .nav-links a.active{color:var(--teal);background:none}
+.has-drop.active-group .drop-btn{box-shadow:none}
+.drop-btn svg{width:14px;height:14px}
+.drop{border-radius:8px;border:1px solid var(--line);padding:8px;box-shadow:var(--shadow-lg)}
+.drop a{border-radius:4px!important;font-size:.88rem!important;letter-spacing:.01em}
+.drop a::after{display:none}
+.nav-links .nav-cta{background:var(--gold)!important;border-radius:4px!important;color:#fff!important;padding:10px 18px;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase}
+.nav-links .nav-cta::after{display:none}
+.nav-links .nav-cta:hover{background:#9a7432!important}
+.menu-btn{border-radius:6px}
+.mobile-menu{box-shadow:0 20px 40px rgba(10,31,58,.12);border-top:1px solid var(--line)}
+.mobile-menu a{font-size:.98rem}
+.mobile-menu .btn{border-radius:4px}
+
+/* ---------- Hero ---------- */
+.hero::before,.hero.has-slides::before{background:linear-gradient(180deg,rgba(10,31,58,.62) 0%,rgba(10,31,58,.28) 40%,rgba(10,31,58,.5) 72%,rgba(10,31,58,.92) 100%)}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(3rem,8.5vw,5.8rem);letter-spacing:.01em;line-height:1}
+.hero .tagline{font-family:var(--serif);font-size:clamp(1.3rem,3.2vw,1.9rem);font-weight:500;color:var(--gold-300)}
+.hero p.lead,.page-hero p.lead{font-weight:400;line-height:1.7}
+.page-hero::before{background:linear-gradient(180deg,rgba(10,31,58,.6) 0%,rgba(10,31,58,.3) 40%,rgba(10,31,58,.92) 100%)}
+.page-hero h1{font-weight:500;font-size:clamp(2.5rem,6.4vw,4.4rem);line-height:1.04}
+.chip{border-radius:4px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);font-size:.78rem;font-weight:600;letter-spacing:.06em;padding:8px 14px}
+.chip i{width:6px;height:6px;transform:rotate(45deg);border-radius:0}
+.slide-cap{border-radius:4px;font-size:.76rem;letter-spacing:.08em}
+.slide-arrow{border-radius:4px;width:44px;height:44px}
+.slide-dots button{height:3px;width:14px;border-radius:0}
+.slide-dots button.active{width:32px}
+
+/* ---------- Icons (shared look) ---------- */
+svg.lc{display:block}
+.ico{color:var(--teal)!important}
+.spec .ico,.svc .ico,.float-card .ico,.wing-card .ico,.card .ico,.why-item .ico,.person .ico{
+  width:56px;height:56px;border-radius:50%;background:#fff!important;
+  border:1px solid var(--gold-300);box-shadow:0 0 0 5px var(--turq-50);
+  display:grid;place-items:center;color:var(--teal)!important;flex:none}
+.spec .ico svg,.svc .ico svg,.float-card .ico svg,.wing-card .ico svg,.card .ico svg,.ico svg{width:24px;height:24px}
+.svc .ico{background:#fff!important}
+.strip-item svg{width:28px;height:28px;color:var(--gold-300);stroke-width:1.4}
+.mbar svg{stroke-width:1.7}
+
+/* ---------- Strip under the hero ---------- */
+.strip,.strip-item{background:var(--teal)}
+.strip-grid{background:rgba(217,181,106,.18)}
+.strip-item{padding:30px 18px}
+.strip-item b{font-family:var(--serif);font-size:1.3rem;font-weight:600;letter-spacing:.02em}
+.strip-item span{font-size:.78rem;letter-spacing:.06em;opacity:.75}
+
+/* ---------- Cards ---------- */
+.card,.svc,.wing-card,.office,.person,.hosp-card,.step,.spec,.form-wrap,.itin-side,.faq details{border-radius:var(--radius)}
+.card{box-shadow:none;border:1px solid var(--line)}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.card-img{border-radius:0}
+.card-tag{border-radius:3px;font-size:.66rem;letter-spacing:.14em;padding:6px 10px;color:var(--teal)}
+.card-body{padding:26px 26px 28px}
+.card-link{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);border-bottom:1px solid var(--gold-300);padding-bottom:3px;align-self:flex-start}
+.card-link:hover{color:var(--gold)}
+.card-link svg{width:16px;height:16px}
+.svc{box-shadow:none;border:1px solid var(--line);padding:30px 26px;gap:20px}
+.svc:hover{box-shadow:var(--shadow-lg);transform:translateY(-3px)}
+.spec{box-shadow:none;border:1px solid var(--line);padding:26px 18px}
+.spec:hover{border-color:var(--gold-300);box-shadow:var(--shadow)}
+.spec b{font-family:var(--serif);font-size:1.2rem;font-weight:600}
+.wing-card{box-shadow:none;padding:32px 28px}
+.wing-card:hover{box-shadow:var(--shadow-lg);border-color:var(--gold-300)}
+.wing-star{border:1px solid var(--gold);background:linear-gradient(180deg,#fdfaf3,#fff)}
+.wing-tag{border-radius:3px;font-size:.64rem;letter-spacing:.16em}
+.step{box-shadow:none;border:1px solid var(--line)}
+.step::before{border-radius:50%;background:var(--teal);color:var(--gold-300);font-family:var(--serif);font-size:1.05rem}
+.step b{font-family:var(--serif);font-size:1.25rem;font-weight:600}
+.office{box-shadow:none;border:1px solid var(--line)}
+.office::after{background:var(--sand);opacity:.8}
+.person{box-shadow:none;border:1px solid var(--line)}
+.mono{font-family:var(--serif);background:var(--teal);border:1px solid var(--gold-300)}
+.hosp-card{box-shadow:none;border:1px solid var(--line);border-top:2px solid var(--gold)}
+.hosp-card b{font-family:var(--serif);font-size:1.35rem}
+.float-card{border-radius:8px!important}
+.note{border-radius:6px;border-left-width:3px}
+
+/* ---------- Ticks ---------- */
+.ticks li::before{background-color:transparent;border:1px solid var(--gold);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b48a3c' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12l4 4 8-8'/%3E%3C/svg%3E")}
+
+/* ---------- Section backgrounds ---------- */
+.maldives,.soft{background:linear-gradient(180deg,var(--turq-50),#fff)}
+.india,.alt,.contact{background:var(--sand)}
+.services{background:linear-gradient(180deg,#fff,var(--sand))}
+.why{background:var(--teal-900)}
+.why::before{background:radial-gradient(circle,rgba(19,154,150,.18),transparent 70%)}
+.why-item{border-radius:var(--radius);background:rgba(255,255,255,.04);border-color:rgba(217,181,106,.22)}
+.why-item .num{font-family:var(--serif);font-weight:500;font-size:2.8rem}
+.why-item h3{font-size:1.45rem}
+
+/* ---------- Tabs, filters, pickers, chips ---------- */
+.tab,.filters button,.pick span,.places-list span{border-radius:4px;border-width:1px;font-size:.84rem;letter-spacing:.04em}
+.pick.cards span{border-radius:8px}
+.counter{border-radius:6px;border-width:1px}
+.counter button{border-radius:4px}
+
+/* ---------- Forms ---------- */
+.form-wrap{box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+.field label{font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--teal)}
+.field input,.field select,.field textarea{border-radius:4px;border-width:1px;background:#fff}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(180,138,60,.14)}
+
+/* ---------- FAQ ---------- */
+.faq details{box-shadow:none;border:1px solid var(--line)}
+.faq summary{font-family:var(--serif);font-size:1.25rem;font-weight:600}
+.faq summary::after{background:none;border:1px solid var(--gold-300);color:var(--gold);font-family:var(--sans);font-weight:300;line-height:1;padding-bottom:2px}
+
+/* ---------- Bands & panels ---------- */
+.cta-band,.plan-teaser{border-radius:12px;background:linear-gradient(120deg,var(--teal-900),var(--teal) 55%,#0f5e6b)}
+.cta-band::after{background:radial-gradient(circle,rgba(217,181,106,.18),transparent 70%)}
+.cta-band h2,.plan-teaser h2{font-weight:500;font-size:clamp(2rem,4.4vw,2.9rem)}
+.summary{border-radius:12px;background:var(--teal-900)}
+.empty-state{border-radius:12px;border:1px dashed var(--gold-300)}
+.empty-state svg{color:var(--gold);stroke-width:1.2}
+.hy-table{border-radius:8px;box-shadow:none;border:1px solid var(--line)}
+.hy-table th{background:var(--teal);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase}
+.itin-cover{border-radius:12px}
+.itin-meta span{border-radius:3px}
+.day .dot{border-width:1px;border-color:var(--gold);color:var(--teal)}
+.split img,.medical-hero .img-stack img,.about-imgs img{border-radius:8px}
+
+/* ---------- Gallery ---------- */
+.gallery-grid figcaption{border-radius:3px;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;background:rgba(10,31,58,.7)}
+
+/* ---------- Footer ---------- */
+footer{background:#081a31;border-top:2px solid var(--gold)}
+footer h4{font-family:var(--sans);font-size:.74rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-300);margin-bottom:18px}
+footer ul{gap:10px}
+footer ul a{font-size:.92rem;transition:color .2s}
+.foot-bottom{border-top-color:rgba(217,181,106,.18);font-size:.78rem;letter-spacing:.04em}
+
+/* ---------- WhatsApp widget ---------- */
+.wa-pop{border-radius:10px;border:1px solid var(--line)}
+.wa-pop header{background:var(--teal-900)}
+
+/* ---------- Mobile quick bar ---------- */
+@media (max-width:639px){
+  .mbar{border-top:1px solid var(--line)}
+  .mbar a{font-size:.68rem;letter-spacing:.06em;text-transform:uppercase}
+  .mbar svg{color:var(--gold)}
+  .btn,.hero-btns .btn{padding:15px 12px;font-size:.72rem;letter-spacing:.08em;gap:8px;text-align:center;line-height:1.35}
+  .hero-btns .btn{white-space:nowrap}
+  .btn svg{width:16px;height:16px}
+  .hero h1{font-size:2.9rem}
+  .section-head{margin-bottom:40px}
+  .card-body h3,.svc h3,.wing-card h3{font-size:1.35rem}
+}
+
+/* Keyboard focus visible everywhere */
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (max-width:380px){
+  .btn,.hero-btns .btn{padding:14px 8px;font-size:.68rem;letter-spacing:.05em}
+}
+
+/* Office cards: three branches side by side on large screens */
+@media (min-width:1000px){ .offices{grid-template-columns:repeat(3,minmax(0,1fr))} }
+.office-addr{font-size:.9rem;color:var(--teal)!important;font-weight:600;margin:-8px 0 16px!important}
