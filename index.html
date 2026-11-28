@@ -23,6 +23,7 @@
 <meta name="twitter:image" content="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=1200&h=630&q=80&auto=format&fit=crop">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" as="image" href="assets/video/hero-poster.jpg">
 <link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -57,28 +58,17 @@
 
 <main>
 <!-- ============ HOME HERO ============ -->
-<section class="hero has-slides" id="home">
-  <!-- ===== HOME SLIDESHOW =====
-       CHANGE IMAGES: each slide is one <figure>. Edit the img src, alt and caption.
-       Add or remove slides freely – the dots update automatically. -->
-  <div class="hero-slides" id="heroSlides" aria-roledescription="carousel" aria-label="Destinations">
-    <figure class="hero-slide active"><img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=1920&q=75&auto=format&fit=crop" alt="Overwater villas of a luxury resort in a turquoise Maldives lagoon" fetchpriority="high"><figcaption>Maldives &middot; Overwater resort villas</figcaption></figure>
-    <figure class="hero-slide"><img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=1920&q=75&auto=format&fit=crop" alt="Aerial view of a Maldives resort with water villas" loading="lazy"><figcaption>Maldives &middot; Island resort</figcaption></figure>
-    <figure class="hero-slide"><img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1920&q=75&auto=format&fit=crop" alt="Maldives resort pool and beach at sunset" loading="lazy"><figcaption>Maldives &middot; Sunset at the resort</figcaption></figure>
-    <figure class="hero-slide"><img src="https://images.unsplash.com/photo-1654023316143-98ade871a8c2?w=1920&q=75&auto=format&fit=crop" alt="Palm-lined beach and clear lagoon on Thoddoo island, Maldives" loading="lazy"><figcaption>Thoddoo &middot; Local island beach</figcaption></figure>
-    <figure class="hero-slide"><img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=1920&q=75&auto=format&fit=crop" alt="Houseboat on the palm-lined Kerala backwaters" loading="lazy"><figcaption>Kerala &middot; Alleppey backwaters</figcaption></figure>
-    <figure class="hero-slide"><img src="https://images.unsplash.com/photo-1491497895121-1334fc14d8c9?w=1920&q=75&auto=format&fit=crop" alt="Misty tea plantations on the hills of Munnar" loading="lazy"><figcaption>Kerala &middot; Munnar tea gardens</figcaption></figure>
-    <figure class="hero-slide"><img src="https://images.unsplash.com/photo-1661067943296-df5fac77edb3?w=1920&q=75&auto=format&fit=crop" alt="Wild tusker elephant beside a lake in a Kerala forest" loading="lazy"><figcaption>Kerala &middot; Wildlife in Thekkady</figcaption></figure>
-  </div>
-  <div class="slide-ui">
-    <div class="container slide-ui-inner">
-      <span class="slide-cap" id="slideCap" aria-live="polite">Maldives &middot; Overwater resort villas</span>
-      <div class="slide-ctrl">
-        <button class="slide-arrow" id="slidePrev" aria-label="Previous photo"><svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></button>
-        <div class="slide-dots" id="slideDots"></div>
-        <button class="slide-arrow" id="slideNext" aria-label="Next photo"><svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></button>
-      </div>
-    </div>
+<section class="hero has-video" id="home">
+  <!-- ===== HOME VIDEO =====
+       A slow 10-second aerial clip of a Maldives island resort that loops silently.
+       Video: Mikhail Nilov on Pexels (free licence). To change it, replace the files in
+       assets/video/ (keep the same names) or edit the src paths below. -->
+  <div class="hero-video" aria-hidden="true">
+    <video autoplay muted loop playsinline preload="auto" poster="assets/video/hero-poster.jpg">
+      <source src="assets/video/hero-720.mp4" type="video/mp4" media="(max-width: 800px)">
+      <source src="assets/video/hero-1080.mp4" type="video/mp4">
+      <source src="assets/video/hero-1080.webm" type="video/webm">
+    </video>
   </div>
   <div class="container">
     <div class="hero-content">
