@@ -213,3 +213,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 @media (max-width:380px){
   .btn,.hero-btns .btn{padding:14px 8px;font-size:.68rem;letter-spacing:.05em}
 }
+
+/* Office cards: three branches side by side on large screens */
+@media (min-width:1000px){ .offices{grid-template-columns:repeat(3,minmax(0,1fr))} }
+.office-addr{font-size:.9rem;color:var(--teal)!important;font-weight:600;margin:-8px 0 16px!important}
