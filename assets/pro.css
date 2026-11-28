@@ -225,3 +225,53 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .hero.has-video .tagline,.hero.has-video .eyebrow{text-shadow:0 1px 12px rgba(10,31,58,.55)}
 .hero.has-video h1,.hero.has-video p.lead{text-shadow:0 2px 18px rgba(10,31,58,.35)}
 @media (prefers-reduced-motion:reduce){.hero-video video{display:none}}
+
+/* ============ NEW FEATURES ============ */
+/* Numbers band */
+.stats-band{background:var(--teal-900);color:#fff;padding:56px 0;border-bottom:1px solid rgba(217,181,106,.2)}
+.stats-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}
+.stat{text-align:center}
+.stat b{display:block;font-family:var(--serif);font-weight:500;font-feature-settings:"lnum" 1;font-size:clamp(3rem,7vw,4.4rem);line-height:1;color:var(--gold-300);font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:10px;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.stat small{display:block;margin-top:6px;font-size:.82rem;font-weight:400;letter-spacing:.02em;text-transform:none;color:rgba(255,255,255,.65)}
+@media (min-width:900px){.stats-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.stat+.stat{border-left:1px solid rgba(217,181,106,.2)}}
+
+/* Offices on the home page */
+.office-strip{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:800px){.office-strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.office-tile{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line);border-top:2px solid var(--gold);border-radius:var(--radius);padding:28px 26px;transition:box-shadow .25s,transform .25s}
+.office-tile:hover{box-shadow:var(--shadow-lg);transform:translateY(-3px)}
+.office-tile .flag{font-size:.7rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.office-tile b{font-family:var(--serif);font-size:1.7rem;font-weight:600;color:var(--teal-900)}
+.office-tile .otime{color:var(--muted);font-size:.92rem}
+.office-tile .otime span{font-weight:700;color:var(--teal);font-variant-numeric:tabular-nums}
+.office-tile .ophone{font-weight:700;color:var(--ink);margin-bottom:8px}
+
+/* Contact map */
+.office-dir{margin:-6px 0 16px!important}
+.office-dir a{color:var(--teal);font-weight:600;font-size:.9rem;border-bottom:1px solid var(--gold-300)}
+.map-wrap{display:grid;gap:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-bottom:36px}
+.map-text{padding:30px 28px}
+.map-text .flag{font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.map-text h2{font-size:1.9rem;margin:6px 0 8px}
+.map-text p{color:var(--muted);margin-bottom:12px}
+.map-wrap iframe{width:100%;min-height:320px;border:0;display:block}
+@media (min-width:900px){.map-wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}.map-text{align-self:center}}
+
+/* Scroll progress, compact header, back to top */
+.scroll-progress{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--gold),var(--gold-300));z-index:70;pointer-events:none}
+.header .nav{transition:height .3s}
+.header.scrolled .nav{height:66px}
+.header.scrolled .brand-stack .brand-mark{width:28px;height:28px}
+.to-top{position:fixed;left:18px;bottom:18px;z-index:58;width:44px;height:44px;border-radius:50%;border:1px solid var(--gold-300);background:rgba(255,255,255,.95);color:var(--teal);display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .3s,transform .3s}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top svg{width:20px;height:20px}
+@media (max-width:639px){.to-top{left:auto;right:14px;bottom:78px;width:40px;height:40px}}
+@media (prefers-reduced-motion:reduce){.scroll-progress{display:none}}
+
+/* Mobile quick bar: real brand colours */
+@media (max-width:639px){
+  .mbar svg{width:24px;height:24px;color:var(--teal);stroke-width:1.7}
+  .mbar svg.wa-ic{color:#25d366}
+  .mbar a{color:var(--teal-900)}
+}
