@@ -3,11 +3,10 @@
    ----------------------------------------------------------
    CHANGE PHONE NUMBERS HERE
    Use full international format, digits only (no +, spaces or dashes).
-   Maldives: Mohamed Rashid. Kochi: Abdul Samad. Oman: Muscat office.
    ========================================================== */
 const CONFIG = {
   maldives: "9607360733",
-  kochi: "919292360733",  // Abdul Samad, Kochi office
+  kochi: "919292360733",  // Kochi office
   oman: "96894892023"     // Oman office, Al Hosn Street, Quriyat, Muscat
 };
 

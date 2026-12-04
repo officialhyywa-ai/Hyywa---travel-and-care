@@ -82,7 +82,7 @@
     const dl = document.getElementById('pl-sum'); dl.textContent = '';
     rows.forEach(([a, b]) => { const dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = a; dd.textContent = b; dl.append(dt, dd); });
     const india = dests.length && dests.every(d => INDIA.includes(d.value));
-    document.getElementById('pl-to').textContent = 'Goes to ' + (india ? 'Abdul Samad, Kochi office' : 'Mohamed Rashid, Maldives office');
+    document.getElementById('pl-to').textContent = 'Goes to ' + (india ? 'our Kochi office' : 'our Maldives office');
     const msg = ['Hello Hyywa, I would like to plan a trip.'].concat(rows.map(r => r[0] + ': ' + r[1]));
     [['Name', 'pl-name'], ['Phone', 'pl-phone'], ['Notes', 'pl-notes']].forEach(([k, id]) => { const v = document.getElementById(id).value.trim(); if (v) msg.push(k + ': ' + v); });
     document.getElementById('pl-send').href = 'https://wa.me/' + (india ? NUM.kochi : NUM.maldives) + '?text=' + encodeURIComponent(msg.join('\n'));
