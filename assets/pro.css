@@ -286,3 +286,16 @@ footer .hy-name{font-size:2.1rem}
 .vm-card .eyebrow{color:var(--gold-300)}
 .vm-card p{font-family:var(--serif);font-size:1.4rem;line-height:1.45;margin-top:12px;color:#fbf6ea}
 @media (min-width:1000px){.steps-7{grid-template-columns:repeat(4,1fr)}}
+/* ---------- Call-to-action boxes: photo background ---------- */
+.cta-band{background:linear-gradient(115deg,rgba(4,51,43,.95) 0%,rgba(8,66,54,.86) 50%,rgba(10,74,61,.62) 100%),var(--cta-img,none) center/cover no-repeat,var(--teal);border:1px solid rgba(226,197,135,.35);box-shadow:0 24px 48px rgba(4,51,43,.18)}
+.cta-band::after{display:none}
+.cta-band h2{text-shadow:0 2px 12px rgba(0,0,0,.25)}
+/* ---------- Buttons never spill out of their box on phones ---------- */
+@media (max-width:640px){
+  .hero-btns,.page-hero .hero-btns{flex-wrap:wrap;gap:10px}
+  .hero-btns .btn,.page-hero .hero-btns .btn{flex:1 1 100%;max-width:none;white-space:normal;min-width:0}
+  .cta-band{padding:40px 22px}
+}
+/* About photos stay inside the screen */
+.about-imgs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media (min-width:641px){.cta-band .hero-btns .btn{max-width:320px;flex:0 1 auto;min-width:240px;white-space:nowrap}}
