@@ -261,3 +261,11 @@ footer .hy-name{font-size:2.1rem}
 .lines .stage-card .ticks{margin-bottom:4px}
 #talents,#digital{scroll-margin-top:80px}
 .has-drop[data-group="hospitality"] .drop{min-width:270px}
+/* ---------- Mobile: compact highlight strip and logo ---------- */
+@media (max-width:640px){
+  .strip-item{padding:18px 10px}
+  .strip-item svg{width:22px;height:22px;margin-bottom:6px}
+  .strip-item b{font-size:1.08rem;line-height:1.25}
+  .strip-item span{display:block;font-size:.72rem;line-height:1.45;letter-spacing:.03em;margin-top:3px}
+  .hy-emblem,.header.scrolled .hy-emblem{width:38px;height:38px}
+}
