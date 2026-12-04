@@ -1,6 +1,6 @@
 /* HYYWA – extra features: dropdowns, filters, checklist, clocks, trip planner, enquiry forms */
 (function () {
-  const NUM = { maldives: '9607360733', kochi: '919207360733', oman: '96894892023' };
+  const NUM = { maldives: '9607360733', kochi: '919292360733', oman: '96894892023' };
   const store = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
 
   // Dropdowns: highlight the group of the current page; tap to open on touch screens

@@ -232,9 +232,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .hy-brand{display:flex;flex-direction:row;align-items:center;gap:10px;text-decoration:none;line-height:1}
 .hy-emblem{width:54px;height:54px;flex:none;border-radius:50%;filter:drop-shadow(0 4px 12px rgba(0,0,0,.22));transition:width .3s,height .3s}
 .hy-word{display:flex;flex-direction:column;align-items:center}
-.hy-name{font-family:var(--serif);font-weight:600;font-size:1.72rem;letter-spacing:.34em;margin-right:-.34em;color:#fbf6ea;transition:color .3s;line-height:1}
+.hy-name{font-family:var(--serif);font-weight:600;font-size:1.9rem;letter-spacing:.38em;margin-right:-.38em;color:#fbf6ea;transition:color .3s;line-height:1}
 .hy-tag{display:flex;align-items:center;gap:7px;margin-top:6px;font-family:var(--sans);font-size:.55rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--gold-300);white-space:nowrap;transition:color .3s}
-.hy-tag::before,.hy-tag::after{content:"";width:14px;height:1px;background:currentColor;opacity:.85}
+.hy-tag::before,.hy-tag::after{content:"";width:11px;height:1px;background:currentColor;opacity:.85}
+.hy-tag > span{margin-right:-.17em}
 /* scrolled header / open mobile menu: cream bar with green logo */
 .header.scrolled,.menu-open .header{background:rgba(251,247,238,.97)}
 .header.scrolled .hy-name,.menu-open .hy-name{color:var(--teal)}
@@ -243,9 +244,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 /* footer: dark emerald, like the dark version of the logo */
 footer .hy-brand{margin-bottom:20px;align-self:flex-start}
 footer .hy-emblem{width:64px;height:64px}
-footer .hy-name{font-size:1.9rem}
-@media (max-width:1100px){.hy-emblem{width:46px;height:46px}.hy-name{font-size:1.45rem}.hy-tag{font-size:.48rem;letter-spacing:.14em}.hy-tag::before,.hy-tag::after{width:9px}}
-@media (max-width:420px){.hy-brand{gap:8px}.hy-emblem,.header.scrolled .hy-emblem{width:42px;height:42px}.hy-name{font-size:1.3rem;letter-spacing:.28em;margin-right:-.28em}.hy-tag{font-size:.44rem;letter-spacing:.1em;gap:5px}.hy-tag::before,.hy-tag::after{width:7px}}
+footer .hy-name{font-size:2.1rem}
+@media (max-width:1100px){.hy-emblem{width:46px;height:46px}.hy-name{font-size:1.6rem;letter-spacing:.36em;margin-right:-.36em}.hy-tag{font-size:.48rem;letter-spacing:.14em}.hy-tag > span{margin-right:-.14em}.hy-tag::before,.hy-tag::after{width:5px}}
+@media (max-width:420px){.hy-brand{gap:8px}.hy-emblem,.header.scrolled .hy-emblem{width:42px;height:42px}.hy-name{font-size:1.42rem;letter-spacing:.32em;margin-right:-.32em}.hy-tag{font-size:.44rem;letter-spacing:.1em;gap:5px}.hy-tag > span{margin-right:-.1em}.hy-tag::before,.hy-tag::after{width:7px}}
 
 /* ---------- Academy: training stages ---------- */
 .stage-card{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:var(--radius);padding:34px 28px 26px;box-shadow:var(--shadow);overflow:hidden}

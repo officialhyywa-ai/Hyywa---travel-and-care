@@ -7,7 +7,7 @@
    ========================================================== */
 const CONFIG = {
   maldives: "9607360733",
-  kochi: "919207360733",  // Abdul Samad, Kochi office
+  kochi: "919292360733",  // Abdul Samad, Kochi office
   oman: "96894892023"     // Oman office, Al Hosn Street, Quriyat, Muscat
 };
 
