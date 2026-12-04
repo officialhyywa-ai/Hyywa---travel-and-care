@@ -5,23 +5,23 @@
    Edit the colour tokens below to adjust the whole site.
    ========================================================== */
 :root{
-  /* Brand colours taken from the HYYWA logo */
-  --teal-900:#0a1f3a;      /* deep navy (headings, footer) */
-  --teal:#0a2240;          /* logo navy */
-  --teal-600:#14466b;
-  --turq:#139a96;          /* logo teal, slightly deeper for contrast */
-  --hy-aqua:#139a96;
-  --turq-50:#eef6f5;
-  --sand:#f8f5ef;          /* warm ivory */
-  --sand-200:#ece4d4;
-  --gold:#b48a3c;          /* refined antique gold */
-  --gold-300:#d9b56a;
-  --ink:#1b2533;
+  /* Brand colours taken from the HYYWA logo (emerald, gold, cream) */
+  --teal-900:#04332b;      /* deepest emerald (footer, dark panels) */
+  --teal:#0a4a3d;          /* logo emerald green */
+  --teal-600:#11624f;
+  --turq:#1c7a63;          /* lighter emerald accent */
+  --hy-aqua:#1c7a63;
+  --turq-50:#eef5f1;
+  --sand:#fbf7ee;          /* logo cream */
+  --sand-200:#efe5cf;
+  --gold:#b08a3e;          /* logo antique gold */
+  --gold-300:#e2c587;
+  --ink:#16261f;
   --muted:#5d6878;
   --line:#e6e2da;
   --radius:10px;
-  --shadow:0 1px 2px rgba(10,31,58,.04),0 6px 20px rgba(10,31,58,.06);
-  --shadow-lg:0 2px 6px rgba(10,31,58,.05),0 24px 48px rgba(10,31,58,.12);
+  --shadow:0 1px 2px rgba(4,51,43,.04),0 6px 20px rgba(4,51,43,.06);
+  --shadow-lg:0 2px 6px rgba(4,51,43,.05),0 24px 48px rgba(4,51,43,.12);
   --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
   --sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
 }
@@ -54,7 +54,7 @@ h3{font-weight:600}
 .btn-outline-dark{box-shadow:inset 0 0 0 1px var(--teal)!important}
 
 /* ---------- Header & navigation ---------- */
-.header.scrolled,.menu-open .header{background:rgba(255,255,255,.97);box-shadow:0 1px 0 var(--line),0 8px 24px rgba(10,31,58,.05)}
+.header.scrolled,.menu-open .header{background:rgba(255,255,255,.97);box-shadow:0 1px 0 var(--line),0 8px 24px rgba(4,51,43,.05)}
 .nav-links a,.drop-btn{border-radius:0!important;padding:8px 12px;font-size:.84rem;font-weight:600;letter-spacing:.04em;position:relative;background:none!important}
 .nav-links > li > a::after,.drop-btn::after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:1px;background:var(--gold-300);transform:scaleX(0);transform-origin:left;transition:transform .3s}
 .nav-links > li > a:hover::after,.nav-links > li > a.active::after,.drop-btn:hover::after,.has-drop.active-group .drop-btn::after{transform:scaleX(1)}
@@ -69,16 +69,16 @@ h3{font-weight:600}
 .nav-links .nav-cta::after{display:none}
 .nav-links .nav-cta:hover{background:#9a7432!important}
 .menu-btn{border-radius:6px}
-.mobile-menu{box-shadow:0 20px 40px rgba(10,31,58,.12);border-top:1px solid var(--line)}
+.mobile-menu{box-shadow:0 20px 40px rgba(4,51,43,.12);border-top:1px solid var(--line)}
 .mobile-menu a{font-size:.98rem}
 .mobile-menu .btn{border-radius:4px}
 
 /* ---------- Hero ---------- */
-.hero::before,.hero.has-slides::before{background:linear-gradient(180deg,rgba(10,31,58,.62) 0%,rgba(10,31,58,.28) 40%,rgba(10,31,58,.5) 72%,rgba(10,31,58,.92) 100%)}
+.hero::before,.hero.has-slides::before{background:linear-gradient(180deg,rgba(4,51,43,.62) 0%,rgba(4,51,43,.28) 40%,rgba(4,51,43,.5) 72%,rgba(4,51,43,.92) 100%)}
 .hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(3rem,8.5vw,5.8rem);letter-spacing:.01em;line-height:1}
 .hero .tagline{font-family:var(--serif);font-size:clamp(1.3rem,3.2vw,1.9rem);font-weight:500;color:var(--gold-300)}
 .hero p.lead,.page-hero p.lead{font-weight:400;line-height:1.7}
-.page-hero::before{background:linear-gradient(180deg,rgba(10,31,58,.6) 0%,rgba(10,31,58,.3) 40%,rgba(10,31,58,.92) 100%)}
+.page-hero::before{background:linear-gradient(180deg,rgba(4,51,43,.6) 0%,rgba(4,51,43,.3) 40%,rgba(4,51,43,.92) 100%)}
 .page-hero h1{font-weight:500;font-size:clamp(2.5rem,6.4vw,4.4rem);line-height:1.04}
 .chip{border-radius:4px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);font-size:.78rem;font-weight:600;letter-spacing:.06em;padding:8px 14px}
 .chip i{width:6px;height:6px;transform:rotate(45deg);border-radius:0}
@@ -182,10 +182,10 @@ svg.lc{display:block}
 .split img,.medical-hero .img-stack img,.about-imgs img{border-radius:8px}
 
 /* ---------- Gallery ---------- */
-.gallery-grid figcaption{border-radius:3px;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;background:rgba(10,31,58,.7)}
+.gallery-grid figcaption{border-radius:3px;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;background:rgba(4,51,43,.7)}
 
 /* ---------- Footer ---------- */
-footer{background:#081a31;border-top:2px solid var(--gold)}
+footer{background:var(--teal-900);border-top:2px solid var(--gold)}
 footer h4{font-family:var(--sans);font-size:.74rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-300);margin-bottom:18px}
 footer ul{gap:10px}
 footer ul a{font-size:.92rem;transition:color .2s}
@@ -221,7 +221,42 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 /* ============ HOME VIDEO BACKGROUND ============ */
 .hero-video{position:absolute;inset:0;z-index:-2;overflow:hidden;background:var(--teal-900) url("video/hero-poster.jpg") center/cover no-repeat}
 .hero-video video{width:100%;height:100%;object-fit:cover;display:block}
-.hero.has-video::before{background:linear-gradient(90deg,rgba(10,31,58,.72) 0%,rgba(10,31,58,.45) 45%,rgba(10,31,58,.15) 100%),linear-gradient(180deg,rgba(10,31,58,.45) 0%,transparent 30%,transparent 70%,rgba(10,31,58,.7) 100%)}
-.hero.has-video .tagline,.hero.has-video .eyebrow{text-shadow:0 1px 12px rgba(10,31,58,.55)}
-.hero.has-video h1,.hero.has-video p.lead{text-shadow:0 2px 18px rgba(10,31,58,.35)}
+.hero.has-video::before{background:linear-gradient(90deg,rgba(4,51,43,.72) 0%,rgba(4,51,43,.45) 45%,rgba(4,51,43,.15) 100%),linear-gradient(180deg,rgba(4,51,43,.45) 0%,transparent 30%,transparent 70%,rgba(4,51,43,.7) 100%)}
+.hero.has-video .tagline,.hero.has-video .eyebrow{text-shadow:0 1px 12px rgba(4,51,43,.55)}
+.hero.has-video h1,.hero.has-video p.lead{text-shadow:0 2px 18px rgba(4,51,43,.35)}
 @media (prefers-reduced-motion:reduce){.hero-video video{display:none}}
+
+/* ==========================================================
+   HYYWA LOGO – emblem + "HYYWA" + "Every Journey Matters."
+   ========================================================== */
+.hy-brand{display:flex;flex-direction:row;align-items:center;gap:10px;text-decoration:none;line-height:1}
+.hy-emblem{width:54px;height:54px;flex:none;border-radius:50%;filter:drop-shadow(0 4px 12px rgba(0,0,0,.22));transition:width .3s,height .3s}
+.hy-word{display:flex;flex-direction:column;align-items:center}
+.hy-name{font-family:var(--serif);font-weight:600;font-size:1.72rem;letter-spacing:.34em;margin-right:-.34em;color:#fbf6ea;transition:color .3s;line-height:1}
+.hy-tag{display:flex;align-items:center;gap:7px;margin-top:6px;font-family:var(--sans);font-size:.55rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--gold-300);white-space:nowrap;transition:color .3s}
+.hy-tag::before,.hy-tag::after{content:"";width:14px;height:1px;background:currentColor;opacity:.85}
+/* scrolled header / open mobile menu: cream bar with green logo */
+.header.scrolled,.menu-open .header{background:rgba(251,247,238,.97)}
+.header.scrolled .hy-name,.menu-open .hy-name{color:var(--teal)}
+.header.scrolled .hy-tag,.menu-open .hy-tag{color:var(--gold)}
+.header.scrolled .hy-emblem{width:48px;height:48px;filter:drop-shadow(0 2px 6px rgba(4,51,43,.18))}
+/* footer: dark emerald, like the dark version of the logo */
+footer .hy-brand{margin-bottom:20px;align-self:flex-start}
+footer .hy-emblem{width:64px;height:64px}
+footer .hy-name{font-size:1.9rem}
+@media (max-width:1100px){.hy-emblem{width:46px;height:46px}.hy-name{font-size:1.45rem}.hy-tag{font-size:.48rem;letter-spacing:.14em}.hy-tag::before,.hy-tag::after{width:9px}}
+@media (max-width:420px){.hy-brand{gap:8px}.hy-emblem,.header.scrolled .hy-emblem{width:42px;height:42px}.hy-name{font-size:1.3rem;letter-spacing:.28em;margin-right:-.28em}.hy-tag{font-size:.44rem;letter-spacing:.1em;gap:5px}.hy-tag::before,.hy-tag::after{width:7px}}
+
+/* ---------- Academy: training stages ---------- */
+.stage-card{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:var(--radius);padding:34px 28px 26px;box-shadow:var(--shadow);overflow:hidden}
+.stage-card .stage-num{position:absolute;top:14px;right:22px;font-family:var(--serif);font-size:3.4rem;font-weight:600;line-height:1;color:var(--sand-200)}
+.stage-card .wing-tag{position:relative;align-self:flex-start}
+.stage-card h3{position:relative;font-size:1.55rem;line-height:1.2;margin:10px 0 8px;color:var(--teal)}
+.stage-card p{color:var(--muted);font-size:.95rem}
+.stage-card .ticks{margin:16px 0 0;gap:9px}
+.stage-card .ticks li{font-size:.92rem;font-weight:500}
+.lines .stage-card .ico{width:52px;height:52px;display:grid;place-items:center;border-radius:50%;background:var(--turq-50);color:var(--teal);margin-bottom:14px}
+.lines .stage-card .card-link{margin-top:auto;padding-top:16px}
+.lines .stage-card .ticks{margin-bottom:4px}
+#talents,#digital{scroll-margin-top:80px}
+.has-drop[data-group="hospitality"] .drop{min-width:270px}

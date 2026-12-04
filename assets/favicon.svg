@@ -1,1 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" rx="26" fill="#0a2240"/><defs><linearGradient id="vt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34c9c1"/><stop offset="1" stop-color="#0a7d85"/></linearGradient><linearGradient id="vg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a97b28"/><stop offset=".5" stop-color="#f0d590"/><stop offset="1" stop-color="#a97b28"/></linearGradient></defs><path d="M26 30H84V33.5C75 33.5 69 36 69 45V155C69 164 75 166.5 84 166.5V170H26V166.5C35 166.5 41 164 41 155V45C41 36 35 33.5 26 33.5Z" fill="#ffffff"/><path d="M116 30H174V33.5C165 33.5 159 36 159 45V155C159 164 165 166.5 174 166.5V170H116V166.5C125 166.5 131 164 131 155V45C131 36 125 33.5 116 33.5Z" fill="url(#vt)"/><path d="M69 99C85 88 100 110 116 100C122 96 127 96 131 97V102C127 101 122 102 116 105.5C100 115 85 93 69 104Z" fill="url(#vg)"/><path d="M100 14L103 20L100 26L97 20Z" fill="url(#vg)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs>
+<radialGradient id="hyBg" cx=".42" cy=".36" r=".75"><stop offset="0" stop-color="#0e5a4a"/><stop offset="1" stop-color="#053a30"/></radialGradient>
+<linearGradient id="hyGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b8893a"/><stop offset=".45" stop-color="#f1d79a"/><stop offset="1" stop-color="#b08232"/></linearGradient>
+<clipPath id="hyGlobe"><circle cx="100" cy="104" r="50"/></clipPath>
+</defs>
+<circle cx="100" cy="100" r="99" fill="#fbf6ea"/>
+<circle cx="100" cy="100" r="97" fill="url(#hyBg)"/>
+<circle cx="100" cy="100" r="91.5" fill="none" stroke="url(#hyGold)" stroke-width="3.2"/>
+<circle cx="100" cy="100" r="84" fill="none" stroke="#ecd9a8" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0 8.796"/>
+<circle cx="100" cy="100" r="77" fill="none" stroke="url(#hyGold)" stroke-width="1.1"/>
+<g fill="none" stroke="#f3ead6" stroke-width="1.1" opacity=".8">
+<circle cx="100" cy="104" r="50"/>
+<ellipse cx="100" cy="104" rx="20" ry="50"/>
+<ellipse cx="100" cy="104" rx="38" ry="50"/>
+<line x1="100" y1="54" x2="100" y2="154"/>
+<g clip-path="url(#hyGlobe)"><path d="M40 69H160M40 86H160M40 104H160M40 122H160M40 139H160"/></g>
+</g>
+<g fill="#fbf4e4">
+<path d="M53 61H90V65.5C84.5 65.5 82 67 82 72V136C82 141 84.5 142.5 90 142.5V147H53V142.5C58.5 142.5 61 141 61 136V72C61 67 58.5 65.5 53 65.5Z"/>
+<path d="M110 61H147V65.5C141.5 65.5 139 67 139 72V136C139 141 141.5 142.5 147 142.5V147H110V142.5C115.5 142.5 118 141 118 136V72C118 67 115.5 65.5 110 65.5Z"/>
+<rect x="81" y="100" width="38" height="8"/>
+</g>
+<path d="M88 79Q100 82 108 93" fill="none" stroke="#e7cf98" stroke-width=".9" stroke-dasharray="1.5 2.5"/>
+<g fill="url(#hyGold)">
+<path d="M100 33L102.4 39.6L109 42L102.4 44.4L100 51L97.6 44.4L91 42L97.6 39.6Z"/>
+<path d="M88 75L89.4 78.6L93 80L89.4 81.4L88 85L86.6 81.4L83 80L86.6 78.6Z"/>
+<path d="M108 89L109.4 92.6L113 94L109.4 95.4L108 99L106.6 95.4L103 94L106.6 92.6Z"/>
+<path d="M104 118L105.4 121.6L109 123L105.4 124.4L104 128L102.6 124.4L99 123L102.6 121.6Z"/>
+<path d="M33 145C84 144 132 122 161 83C127 114 82 133 33 145Z"/>
+<path transform="translate(149 60) rotate(50 12 12) scale(.95)" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/>
+</g>
+</svg>

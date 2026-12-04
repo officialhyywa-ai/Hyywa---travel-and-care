@@ -1,14 +1,19 @@
-# Hyywa – Travel & Care
+# HYYWA – Every Journey Matters.
 
-Website for **hyywa.com**, built on the original Hushara Travel Solutions site, renamed to Hyywa and extended with the new plan:
-Hyywa Holidays, Hyywa Care (medical travel to Kerala), Hyywa Partners (marketing) and Hyywa Academy (hospitality training).
+Website for **hyywa.com**. HYYWA has three divisions: **Hyywa Holidays** (Maldives resort holidays, plus Kerala and India tours), **Hyywa MedCare** (medical travel coordination to Kerala) and **Hyywa Hospitality Solutions** (pre-opening and operations support, **Hyywa Academy** training, **Hyywa Talents** recruitment, digital and brand services).
+
+## Brand
+- Logo: round emblem + "HYYWA" + "Every Journey Matters." The emblem is drawn as SVG (`logo-mark` symbol in every page, also `assets/logo-icon.svg` and `assets/favicon.svg`); the wordmark is live text styled in `assets/pro.css` (`.hy-brand`).
+- Original logo artwork from the client: `assets/brand/hyywa-logo-light.jpg` and `assets/brand/hyywa-logo-dark.jpg`.
+- Colours (top of `assets/pro.css`): emerald green `#0a4a3d`, deep emerald `#04332b` (footer), antique gold `#b08a3e`, cream `#fbf7ee`.
+- Contact numbers are always listed Kochi first, then Maldives, then Oman.
 
 ## Pages
-Home (photo slideshow), Maldives, Kerala Tours, Kerala Backwaters, Munnar, India Tours, Medical Travel (Hyywa Care),
-Ayurveda, Sample Itineraries, Plan My Trip, Partners, Academy, Reviews, Travel Services, About, Contact, 404.
+Home (photo slideshow), Maldives, Kerala Tours, Kerala Backwaters, Munnar, India Tours, Medical Travel (Hyywa MedCare),
+Ayurveda, Sample Itineraries, Plan My Trip, Hospitality Solutions (partners.html), Academy, Reviews, Travel Services, About, Contact, 404.
 
 ## Edit
-- Phone numbers: `assets/script.js` (CONFIG) – Maldives +960 736 0733, Kochi +91 92073 60733.
+- Phone numbers: `assets/script.js` (CONFIG) and `assets/hyywa.js` (NUM) – Kochi +91 92073 60733, Maldives +960 736 0733, Oman +968 9489 2023.
 - Design: `assets/style.css` (original) and `assets/hyywa.css` (new additions).
 - New features: `assets/hyywa.js` (trip planner, hospital filter, checklist, office clocks, enquiry forms).
 - Photos are free Unsplash images; search for "CHANGE IMAGE" in the .html files to swap them for your own.
