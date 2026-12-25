@@ -7,7 +7,8 @@
 const CONFIG = {
   maldives: "9607360733",
   kochi: "919292360733",  // Kochi office
-  oman: "96894892023"     // Oman office, Al Hosn Street, Quriyat, Muscat
+  oman: "96894892023",    // Oman office, Al Hosn Street, Quriyat, Muscat
+  bangalore: "919061972768" // Bangalore office, Kasturi Nagar
 };
 
 function waNumber(office){
