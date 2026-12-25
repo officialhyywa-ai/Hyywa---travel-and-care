@@ -24,13 +24,8 @@
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://images.unsplash.com">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
-<link rel="stylesheet" href="assets/hyywa.css">
-<link rel="stylesheet" href="assets/pro.css">
-<link rel="stylesheet" href="assets/care.css">
+<link rel="preload" as="font" type="font/woff2" href="assets/figtree.woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=3">
 </head>
 <body data-page="partners">
 <!-- Reusable icons -->
@@ -47,15 +42,83 @@
       <svg class="hy-emblem" aria-hidden="true"><use href="#logo-mark"/></svg>
       <span class="hy-word"><span class="hy-name">HYYWA</span><span class="hy-tag"><span>Every Journey Matters</span></span></span>
     </a>
-    <ul class="nav-links"><li class="has-drop" data-group="care"><button class="drop-btn" type="button" aria-expanded="false">Medical Travel<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="drop"><li><a href="medical-tourism-kerala.html" data-nav="medical">How Medical Travel Works</a></li><li><a href="medical-tourism-kerala.html#hospitals" data-nav="medical-h">Hospitals by City</a></li><li><a href="medical-tourism-kerala.html#treatments" data-nav="medical-t">Treatments</a></li><li><a href="ayurveda-kerala.html" data-nav="ayurveda">Ayurveda</a></li></ul></li><li><a href="maldivian-patients.html" data-nav="maldivian">Maldivian Patients</a></li><li><a href="gulf-patients.html" data-nav="gulf">Gulf Patients</a></li><li><a href="patient-profile.html" data-nav="profile">My Profile</a></li><li class="has-drop" data-group="holidays"><button class="drop-btn" type="button" aria-expanded="false">Holidays<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="drop"><li><a href="maldives-holiday-packages.html" data-nav="maldives">Maldives Packages</a></li><li><a href="kerala-tour-packages.html" data-nav="kerala">Kerala Tours</a></li><li><a href="kerala-backwaters-tour.html" data-nav="backwaters">Kerala Backwaters</a></li><li><a href="munnar-tour-packages.html" data-nav="munnar">Munnar</a></li><li><a href="india-tour-packages.html" data-nav="india">India Tours</a></li><li><a href="itineraries.html" data-nav="itineraries">Sample Itineraries</a></li><li><a href="services.html" data-nav="services">Travel Services</a></li><li><a href="plan-my-trip.html" data-nav="plan">Plan My Trip</a></li></ul></li><li class="has-drop" data-group="hospitality"><button class="drop-btn" type="button" aria-expanded="false">More<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="drop"><li><a href="about.html" data-nav="about">About Us</a></li><li><a href="reviews.html" data-nav="reviews">Reviews</a></li><li><a href="partners.html" data-nav="partners">Hospitality Solutions</a></li><li><a href="academy.html" data-nav="academy">Hyywa Academy · Training</a></li><li><a href="partners.html#talents" data-nav="talents">Hyywa Talents · Recruitment</a></li><li><a href="partners.html#digital" data-nav="digital">Digital &amp; Brand Services</a></li></ul></li><li><a href="contact.html" data-nav="contact">Contact</a></li><li><a href="#" class="nav-cta js-wa" data-office="kochi" data-msg="Hello HYYWA, I need help with medical treatment in Kerala. I will send my reports.">Send My Reports</a></li></ul>
+    <ul class="main-nav">
+      <li><a href="maldivian-patients.html" data-nav="maldivian">Maldivian patients</a></li>
+      <li><a href="gulf-patients.html" data-nav="gulf">Gulf patients</a></li>
+      <li class="has-menu"><button class="menu-tab" type="button" aria-expanded="false" aria-controls="menuCare">Treatments<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="menu-panel" id="menuCare"><div class="menu-col">
+          <a href="medical-tourism-kerala.html" data-nav="medical"><b>How it works</b><span>From your first message to follow-up</span></a>
+          <a href="medical-tourism-kerala.html#hospitals"><b>Hospitals by city</b><span>Kochi, Calicut, Kottakkal and more</span></a>
+          <a href="medical-tourism-kerala.html#treatments"><b>Treatments</b><span>Heart, bones, cancer, fertility and more</span></a>
+          <a href="ayurveda-kerala.html" data-nav="ayurveda"><b>Ayurveda</b><span>An optional extra after treatment</span></a>
+        </div></div></li>
+      <li class="has-menu"><button class="menu-tab" type="button" aria-expanded="false" aria-controls="menuHoliday">Holidays<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="menu-panel menu-wide" id="menuHoliday"><div class="menu-col">
+          <p>Packages</p>
+          <a href="maldives-holiday-packages.html" data-nav="maldives">Maldives</a>
+          <a href="kerala-tour-packages.html" data-nav="kerala">Kerala</a>
+          <a href="kerala-backwaters-tour.html" data-nav="backwaters">Kerala backwaters</a>
+          <a href="munnar-tour-packages.html" data-nav="munnar">Munnar</a>
+          <a href="india-tour-packages.html" data-nav="india">India</a>
+        </div><div class="menu-col">
+          <p>Plan a holiday</p>
+          <a href="itineraries.html" data-nav="itineraries">Sample itineraries</a>
+          <a href="plan-my-trip.html" data-nav="plan">Plan my trip</a>
+          <a href="services.html" data-nav="services">Travel services</a>
+        </div></div></li>
+      <li class="has-menu"><button class="menu-tab" type="button" aria-expanded="false" aria-controls="menuAbout">About<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="menu-panel menu-wide menu-right" id="menuAbout"><div class="menu-col">
+          <p>HYYWA</p>
+          <a href="about.html" data-nav="about">About us</a>
+          <a href="reviews.html" data-nav="reviews">Reviews</a>
+        </div><div class="menu-col">
+          <p>For businesses</p>
+          <a href="partners.html" data-nav="partners">Hospitality solutions</a>
+          <a href="academy.html" data-nav="academy">Academy and training</a>
+          <a href="partners.html#talents">Talents and recruitment</a>
+          <a href="partners.html#digital">Digital and brand services</a>
+        </div></div></li>
+      <li><a href="contact.html" data-nav="contact">Contact</a></li>
+    </ul>
+    <div class="nav-side">
+      <a class="nav-profile" href="patient-profile.html" data-nav="profile"><svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>My profile</span></a>
+      <a href="#" class="btn btn-teal js-wa" data-office="kochi" data-msg="Hello HYYWA, I need help with medical treatment in Kerala. I will send my reports.">Send my reports</a>
+    </div>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span></button>
   </div>
 </header>
-<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile menu"><a href="index.html" data-nav="home">Home</a><span class="m-group">Medical travel</span><a href="maldivian-patients.html" data-nav="maldivian" class="m-sub">For Maldivian Patients</a><a href="gulf-patients.html" data-nav="gulf" class="m-sub">For Gulf Patients</a><a href="medical-tourism-kerala.html" data-nav="medical" class="m-sub">How Medical Travel Works</a><a href="medical-tourism-kerala.html#hospitals" data-nav="medical-h" class="m-sub">Hospitals by City</a><a href="ayurveda-kerala.html" data-nav="ayurveda" class="m-sub">Ayurveda</a><a href="patient-profile.html" data-nav="profile" class="m-sub">My Profile</a><a href="contact.html" data-nav="contact">Contact</a><a href="about.html" data-nav="about">About Us</a><a href="reviews.html" data-nav="reviews">Reviews</a><span class="m-group">Holidays</span><a href="maldives-holiday-packages.html" data-nav="maldives" class="m-sub">Maldives Packages</a><a href="kerala-tour-packages.html" data-nav="kerala" class="m-sub">Kerala Tours</a><a href="kerala-backwaters-tour.html" data-nav="backwaters" class="m-sub">Kerala Backwaters</a><a href="munnar-tour-packages.html" data-nav="munnar" class="m-sub">Munnar</a><a href="india-tour-packages.html" data-nav="india" class="m-sub">India Tours</a><a href="itineraries.html" data-nav="itineraries" class="m-sub">Sample Itineraries</a><a href="services.html" data-nav="services" class="m-sub">Travel Services</a><a href="plan-my-trip.html" data-nav="plan" class="m-sub">Plan My Trip</a><span class="m-group">For hotels and businesses</span><a href="partners.html" data-nav="partners" class="m-sub">Hospitality Solutions</a><a href="academy.html" data-nav="academy" class="m-sub">Hyywa Academy · Training</a><a href="partners.html#talents" data-nav="talents" class="m-sub">Hyywa Talents · Recruitment</a><a href="partners.html#digital" data-nav="digital" class="m-sub">Digital &amp; Brand Services</a><a href="#" class="btn btn-gold js-wa" data-office="kochi" data-msg="Hello HYYWA, I need help with medical treatment in Kerala. I will send my reports.">Send My Reports</a></nav>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile menu">
+  <a href="maldivian-patients.html" data-nav="maldivian">Maldivian patients</a>
+  <a href="gulf-patients.html" data-nav="gulf">Gulf patients</a>
+  <details><summary>Treatments<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div>
+    <a href="medical-tourism-kerala.html" data-nav="medical">How it works</a>
+    <a href="medical-tourism-kerala.html#hospitals">Hospitals by city</a>
+    <a href="medical-tourism-kerala.html#treatments">Treatments</a>
+    <a href="ayurveda-kerala.html" data-nav="ayurveda">Ayurveda</a></div></details>
+  <details><summary>Holidays<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div>
+    <a href="maldives-holiday-packages.html" data-nav="maldives">Maldives packages</a>
+    <a href="kerala-tour-packages.html" data-nav="kerala">Kerala packages</a>
+    <a href="kerala-backwaters-tour.html" data-nav="backwaters">Kerala backwaters</a>
+    <a href="munnar-tour-packages.html" data-nav="munnar">Munnar</a>
+    <a href="india-tour-packages.html" data-nav="india">India packages</a>
+    <a href="itineraries.html" data-nav="itineraries">Sample itineraries</a>
+    <a href="plan-my-trip.html" data-nav="plan">Plan my trip</a>
+    <a href="services.html" data-nav="services">Travel services</a></div></details>
+  <details><summary>About<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div>
+    <a href="about.html" data-nav="about">About us</a>
+    <a href="reviews.html" data-nav="reviews">Reviews</a>
+    <a href="partners.html" data-nav="partners">Hospitality solutions</a>
+    <a href="academy.html" data-nav="academy">Academy and training</a>
+    <a href="partners.html#talents">Talents and recruitment</a>
+    <a href="partners.html#digital">Digital and brand services</a></div></details>
+  <a href="contact.html" data-nav="contact">Contact</a>
+  <a href="patient-profile.html" data-nav="profile">My profile</a>
+  <a href="#" class="btn btn-teal js-wa" data-office="kochi" data-msg="Hello HYYWA, I need help with medical treatment in Kerala. I will send my reports.">Send my reports</a>
+</nav>
 
 <main>
 <section class="page-hero">
-  <div class="hero-bg"><img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1920&q=75&auto=format&fit=crop" alt="" fetchpriority="high"></div>
+  <div class="hero-bg"><img data-full src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1400&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=640&q=75&auto=format&fit=crop 640w, https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=960&q=75&auto=format&fit=crop 960w, https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1400&q=75&auto=format&fit=crop 1400w, https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=2000&q=75&auto=format&fit=crop 2000w" sizes="100vw" alt="" fetchpriority="high"></div>
   <div class="container">
     <ol class="crumbs"><li><a href="index.html">Home</a></li><li aria-current="page">Hospitality Solutions</li></ol>
     <span class="eyebrow">Hyywa Hospitality Solutions</span>
@@ -67,7 +130,7 @@
 <div class="section-head reveal"><span class="eyebrow">What We Do</span><h2>Six Ways We Support Your Business</h2><p>Choose a single service or combine them into one tailored package, with one point of contact from start to finish.</p></div>
 <div class="grid grid-3 stages lines"><div class="stage-card reveal"><div class="ico"><svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z" /><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2" /><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2" /><path d="M10 6h4" /><path d="M10 10h4" /><path d="M10 14h4" /><path d="M10 18h4" /></svg></div><span class="wing-tag">Establish</span><h3>Business Establishment &amp; Development</h3><ul class="ticks"><li>Concept and business planning</li><li>Feasibility studies and project reports</li><li>Property opening and operational setup</li><li>Strategy, expansion and growth planning</li></ul></div><div class="stage-card reveal"><div class="ico"><svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z" /><circle cx="12" cy="12" r="3" /></svg></div><span class="wing-tag">Operate</span><h3>Operations &amp; Management Consulting</h3><ul class="ticks"><li>Operational reviews and SOPs</li><li>Service quality and staff performance</li><li>Revenue, sales and guest experience</li><li>Ongoing management advisory</li></ul></div><div class="stage-card reveal"><div class="ico"><svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg></div><span class="wing-tag">Train</span><h3>Hyywa Academy</h3><ul class="ticks"><li>Pre-opening team training</li><li>In-house training for operating properties</li><li>Skills upgrading for existing staff</li><li>Job-seeker training and interview preparation</li></ul><a class="card-link" href="academy.html">Explore the Academy <svg><use href="#i-arrow"/></svg></a></div><div class="stage-card reveal"><div class="ico"><svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg></div><span class="wing-tag">Recruit</span><h3>Hyywa Talents</h3><ul class="ticks"><li>Hospitality vacancy sourcing</li><li>Candidate sourcing and screening</li><li>Interview coordination</li><li>Staffing support for new and running properties</li></ul><a class="card-link" href="#talents">About Hyywa Talents <svg><use href="#i-arrow"/></svg></a></div><div class="stage-card reveal"><div class="ico"><svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2" /><path d="M8 21h8" /><path d="M12 17v4" /></svg></div><span class="wing-tag">Promote</span><h3>Digital &amp; Brand Services</h3><ul class="ticks"><li>Website creation and management</li><li>Social media and content</li><li>Digital marketing and advertising</li><li>Brand and online reputation</li></ul><a class="card-link" href="#digital">Digital services <svg><use href="#i-arrow"/></svg></a></div><div class="stage-card reveal"><div class="ico"><svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 7 13.5 15.5 8.5 10.5 2 17" /><path d="M16 7h6v6" /></svg></div><span class="wing-tag">Grow</span><h3>Business Growth &amp; Expansion</h3><ul class="ticks"><li>Customer acquisition and marketing strategy</li><li>Partnership and sales development</li><li>Expansion project planning</li><li>Tailored support for your goals</li></ul></div></div></div></section>
 <section class="alt" id="talents"><div class="container split">
-<div class="reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1100&q=75&auto=format&fit=crop" alt="Hospitality team meeting"></div>
+<div class="reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1100&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=480&q=75&auto=format&fit=crop 480w, https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=75&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1100&q=75&auto=format&fit=crop 1100w" sizes="(min-width:1000px) 50vw, 94vw" alt="Hospitality team meeting"></div>
 <div class="reveal"><span class="eyebrow">Hyywa Talents · Recruitment</span><h2>The Right People for Your Property</h2>
 <p>Good service starts with the right team. Hyywa Talents helps hotels, resorts and guest houses find, screen and prepare hospitality staff, and helps candidates find roles that suit them.</p>
 <ul class="ticks"><li>Vacancy sourcing and coordination with employers</li><li>Candidate sourcing, screening and interview coordination</li><li>Staffing support for pre-opening and operating properties</li><li><span>New recruits can be trained by <a href="academy.html">Hyywa Academy</a> before they start</span></li></ul>
@@ -79,7 +142,7 @@
 <section class="alt"><div class="container split">
 <div class="reveal"><span class="eyebrow">Who We Work With</span><h2>Built for Hospitality Businesses</h2>
 <ul class="ticks"><li>New hotels, resorts and guest houses preparing to open</li><li>Operating properties that want better service, reviews and revenue</li><li>Owners and investors planning a new project or expansion</li><li>Hospitality businesses in the Maldives, India, the UAE and beyond</li></ul></div>
-<div class="reveal"><div class="steps steps-3"><div class="step"><b>A free conversation</b><p>About your property, stage and goals.</p></div><div class="step"><b>A written proposal</b><p>Scope, deliverables, timeline and fee, agreed in writing.</p></div><div class="step"><b>Deliver &amp; review</b><p>We get to work, then review results with you regularly.</p></div></div></div>
+<div class="reveal"><div class="steps steps-3"><div class="step"><b>A first conversation</b><p>About your property, stage and goals.</p></div><div class="step"><b>A written proposal</b><p>Scope, deliverables, timeline and fee, agreed in writing.</p></div><div class="step"><b>Deliver &amp; review</b><p>We get to work, then review results with you regularly.</p></div></div></div>
 </div></section>
 <section id="partner-form"><div class="container split top"><div class="reveal"><span class="eyebrow">Get in Touch</span><h2>Tell Us About Your Property</h2><p>We reply within one working day.</p></div><div class="form-wrap reveal"><form class="hy-form" data-topic="Hospitality Solutions" data-office="kochi" id="pf">
 <div class="form-grid">
@@ -159,7 +222,7 @@
 <button class="wa-float" id="waFloat" aria-label="Chat on WhatsApp"><svg><use href="#i-wa"/></svg></button>
 
 <nav class="mbar" aria-label="Quick actions"><a href="#" class="js-wa" data-office="kochi" data-msg="Hello HYYWA, I would like some information."><svg><use href="#i-wa"/></svg>WhatsApp</a><a href="#" class="js-wa" data-office="kochi" data-msg="Hello HYYWA, I need help with medical treatment in Kerala. I will send my reports."><svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v5h6M16 13H8M16 17H8M10 9H8"/></svg>Send reports</a><a href="patient-profile.html"><svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>My profile</a></nav>
-<script src="assets/script.js"></script>
-<script src="assets/hyywa.js"></script>
+<script src="assets/script.js?v=3"></script>
+<script src="assets/hyywa.js?v=3"></script>
 </body>
 </html>

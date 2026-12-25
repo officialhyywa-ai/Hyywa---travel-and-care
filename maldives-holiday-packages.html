@@ -24,13 +24,8 @@
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://images.unsplash.com">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
-<link rel="stylesheet" href="assets/hyywa.css">
-<link rel="stylesheet" href="assets/pro.css">
-<link rel="stylesheet" href="assets/care.css">
+<link rel="preload" as="font" type="font/woff2" href="assets/figtree.woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=3">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hyywa.com/"},{"@type":"ListItem","position":2,"name":"Maldives Holiday Packages","item":"https://hyywa.com/maldives-holiday-packages.html"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the best time to visit the Maldives?","acceptedAnswer":{"@type":"Answer","text":"November to April is the dry season with calm seas and lots of sunshine. May to October brings some rain but also good value and great conditions for surfing and spotting manta rays."}},{"@type":"Question","name":"What is the difference between a resort and a local island holiday?","acceptedAnswer":{"@type":"Answer","text":"Resorts are private islands with luxury villas and all facilities in one place. Local islands such as Thoddoo have guesthouses, local life and lower prices, with designated tourist beaches."}},{"@type":"Question","name":"How do I get from the airport to my island?","acceptedAnswer":{"@type":"Answer","text":"Depending on the island, transfers are by speedboat, seaplane or a domestic flight plus a boat. We arrange the whole journey and meet you at Velana International Airport."}},{"@type":"Question","name":"Can you plan a Maldives honeymoon package?","acceptedAnswer":{"@type":"Answer","text":"Yes. Honeymoon packages can include villa upgrades, couple's spa treatments, a sandbank picnic and a private beach dinner, depending on the resort."}}]}</script>
 </head>
@@ -49,24 +44,92 @@
       <svg class="hy-emblem" aria-hidden="true"><use href="#logo-mark"/></svg>
       <span class="hy-word"><span class="hy-name">HYYWA</span><span class="hy-tag"><span>Every Journey Matters</span></span></span>
     </a>
-    <ul class="nav-links"><li class="has-drop" data-group="care"><button class="drop-btn" type="button" aria-expanded="false">Medical Travel<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="drop"><li><a href="medical-tourism-kerala.html" data-nav="medical">How Medical Travel Works</a></li><li><a href="medical-tourism-kerala.html#hospitals" data-nav="medical-h">Hospitals by City</a></li><li><a href="medical-tourism-kerala.html#treatments" data-nav="medical-t">Treatments</a></li><li><a href="ayurveda-kerala.html" data-nav="ayurveda">Ayurveda</a></li></ul></li><li><a href="maldivian-patients.html" data-nav="maldivian">Maldivian Patients</a></li><li><a href="gulf-patients.html" data-nav="gulf">Gulf Patients</a></li><li><a href="patient-profile.html" data-nav="profile">My Profile</a></li><li class="has-drop" data-group="holidays"><button class="drop-btn" type="button" aria-expanded="false">Holidays<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="drop"><li><a href="maldives-holiday-packages.html" data-nav="maldives">Maldives Packages</a></li><li><a href="kerala-tour-packages.html" data-nav="kerala">Kerala Tours</a></li><li><a href="kerala-backwaters-tour.html" data-nav="backwaters">Kerala Backwaters</a></li><li><a href="munnar-tour-packages.html" data-nav="munnar">Munnar</a></li><li><a href="india-tour-packages.html" data-nav="india">India Tours</a></li><li><a href="itineraries.html" data-nav="itineraries">Sample Itineraries</a></li><li><a href="services.html" data-nav="services">Travel Services</a></li><li><a href="plan-my-trip.html" data-nav="plan">Plan My Trip</a></li></ul></li><li class="has-drop" data-group="hospitality"><button class="drop-btn" type="button" aria-expanded="false">More<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="drop"><li><a href="about.html" data-nav="about">About Us</a></li><li><a href="reviews.html" data-nav="reviews">Reviews</a></li><li><a href="partners.html" data-nav="partners">Hospitality Solutions</a></li><li><a href="academy.html" data-nav="academy">Hyywa Academy · Training</a></li><li><a href="partners.html#talents" data-nav="talents">Hyywa Talents · Recruitment</a></li><li><a href="partners.html#digital" data-nav="digital">Digital &amp; Brand Services</a></li></ul></li><li><a href="contact.html" data-nav="contact">Contact</a></li><li><a href="#" class="nav-cta js-wa" data-office="kochi" data-msg="Hello HYYWA, I need help with medical treatment in Kerala. I will send my reports.">Send My Reports</a></li></ul>
+    <ul class="main-nav">
+      <li><a href="maldivian-patients.html" data-nav="maldivian">Maldivian patients</a></li>
+      <li><a href="gulf-patients.html" data-nav="gulf">Gulf patients</a></li>
+      <li class="has-menu"><button class="menu-tab" type="button" aria-expanded="false" aria-controls="menuCare">Treatments<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="menu-panel" id="menuCare"><div class="menu-col">
+          <a href="medical-tourism-kerala.html" data-nav="medical"><b>How it works</b><span>From your first message to follow-up</span></a>
+          <a href="medical-tourism-kerala.html#hospitals"><b>Hospitals by city</b><span>Kochi, Calicut, Kottakkal and more</span></a>
+          <a href="medical-tourism-kerala.html#treatments"><b>Treatments</b><span>Heart, bones, cancer, fertility and more</span></a>
+          <a href="ayurveda-kerala.html" data-nav="ayurveda"><b>Ayurveda</b><span>An optional extra after treatment</span></a>
+        </div></div></li>
+      <li class="has-menu"><button class="menu-tab" type="button" aria-expanded="false" aria-controls="menuHoliday">Holidays<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="menu-panel menu-wide" id="menuHoliday"><div class="menu-col">
+          <p>Packages</p>
+          <a href="maldives-holiday-packages.html" data-nav="maldives">Maldives</a>
+          <a href="kerala-tour-packages.html" data-nav="kerala">Kerala</a>
+          <a href="kerala-backwaters-tour.html" data-nav="backwaters">Kerala backwaters</a>
+          <a href="munnar-tour-packages.html" data-nav="munnar">Munnar</a>
+          <a href="india-tour-packages.html" data-nav="india">India</a>
+        </div><div class="menu-col">
+          <p>Plan a holiday</p>
+          <a href="itineraries.html" data-nav="itineraries">Sample itineraries</a>
+          <a href="plan-my-trip.html" data-nav="plan">Plan my trip</a>
+          <a href="services.html" data-nav="services">Travel services</a>
+        </div></div></li>
+      <li class="has-menu"><button class="menu-tab" type="button" aria-expanded="false" aria-controls="menuAbout">About<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="menu-panel menu-wide menu-right" id="menuAbout"><div class="menu-col">
+          <p>HYYWA</p>
+          <a href="about.html" data-nav="about">About us</a>
+          <a href="reviews.html" data-nav="reviews">Reviews</a>
+        </div><div class="menu-col">
+          <p>For businesses</p>
+          <a href="partners.html" data-nav="partners">Hospitality solutions</a>
+          <a href="academy.html" data-nav="academy">Academy and training</a>
+          <a href="partners.html#talents">Talents and recruitment</a>
+          <a href="partners.html#digital">Digital and brand services</a>
+        </div></div></li>
+      <li><a href="contact.html" data-nav="contact">Contact</a></li>
+    </ul>
+    <div class="nav-side">
+      <a class="nav-profile" href="patient-profile.html" data-nav="profile"><svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>My profile</span></a>
+      <a href="#" class="btn btn-teal js-wa" data-office="kochi" data-msg="Hello HYYWA, I need help with medical treatment in Kerala. I will send my reports.">Send my reports</a>
+    </div>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span></button>
   </div>
 </header>
-<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile menu"><a href="index.html" data-nav="home">Home</a><span class="m-group">Medical travel</span><a href="maldivian-patients.html" data-nav="maldivian" class="m-sub">For Maldivian Patients</a><a href="gulf-patients.html" data-nav="gulf" class="m-sub">For Gulf Patients</a><a href="medical-tourism-kerala.html" data-nav="medical" class="m-sub">How Medical Travel Works</a><a href="medical-tourism-kerala.html#hospitals" data-nav="medical-h" class="m-sub">Hospitals by City</a><a href="ayurveda-kerala.html" data-nav="ayurveda" class="m-sub">Ayurveda</a><a href="patient-profile.html" data-nav="profile" class="m-sub">My Profile</a><a href="contact.html" data-nav="contact">Contact</a><a href="about.html" data-nav="about">About Us</a><a href="reviews.html" data-nav="reviews">Reviews</a><span class="m-group">Holidays</span><a href="maldives-holiday-packages.html" data-nav="maldives" class="m-sub">Maldives Packages</a><a href="kerala-tour-packages.html" data-nav="kerala" class="m-sub">Kerala Tours</a><a href="kerala-backwaters-tour.html" data-nav="backwaters" class="m-sub">Kerala Backwaters</a><a href="munnar-tour-packages.html" data-nav="munnar" class="m-sub">Munnar</a><a href="india-tour-packages.html" data-nav="india" class="m-sub">India Tours</a><a href="itineraries.html" data-nav="itineraries" class="m-sub">Sample Itineraries</a><a href="services.html" data-nav="services" class="m-sub">Travel Services</a><a href="plan-my-trip.html" data-nav="plan" class="m-sub">Plan My Trip</a><span class="m-group">For hotels and businesses</span><a href="partners.html" data-nav="partners" class="m-sub">Hospitality Solutions</a><a href="academy.html" data-nav="academy" class="m-sub">Hyywa Academy · Training</a><a href="partners.html#talents" data-nav="talents" class="m-sub">Hyywa Talents · Recruitment</a><a href="partners.html#digital" data-nav="digital" class="m-sub">Digital &amp; Brand Services</a><a href="#" class="btn btn-gold js-wa" data-office="kochi" data-msg="Hello HYYWA, I need help with medical treatment in Kerala. I will send my reports.">Send My Reports</a></nav>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile menu">
+  <a href="maldivian-patients.html" data-nav="maldivian">Maldivian patients</a>
+  <a href="gulf-patients.html" data-nav="gulf">Gulf patients</a>
+  <details><summary>Treatments<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div>
+    <a href="medical-tourism-kerala.html" data-nav="medical">How it works</a>
+    <a href="medical-tourism-kerala.html#hospitals">Hospitals by city</a>
+    <a href="medical-tourism-kerala.html#treatments">Treatments</a>
+    <a href="ayurveda-kerala.html" data-nav="ayurveda">Ayurveda</a></div></details>
+  <details><summary>Holidays<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div>
+    <a href="maldives-holiday-packages.html" data-nav="maldives">Maldives packages</a>
+    <a href="kerala-tour-packages.html" data-nav="kerala">Kerala packages</a>
+    <a href="kerala-backwaters-tour.html" data-nav="backwaters">Kerala backwaters</a>
+    <a href="munnar-tour-packages.html" data-nav="munnar">Munnar</a>
+    <a href="india-tour-packages.html" data-nav="india">India packages</a>
+    <a href="itineraries.html" data-nav="itineraries">Sample itineraries</a>
+    <a href="plan-my-trip.html" data-nav="plan">Plan my trip</a>
+    <a href="services.html" data-nav="services">Travel services</a></div></details>
+  <details><summary>About<svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div>
+    <a href="about.html" data-nav="about">About us</a>
+    <a href="reviews.html" data-nav="reviews">Reviews</a>
+    <a href="partners.html" data-nav="partners">Hospitality solutions</a>
+    <a href="academy.html" data-nav="academy">Academy and training</a>
+    <a href="partners.html#talents">Talents and recruitment</a>
+    <a href="partners.html#digital">Digital and brand services</a></div></details>
+  <a href="contact.html" data-nav="contact">Contact</a>
+  <a href="patient-profile.html" data-nav="profile">My profile</a>
+  <a href="#" class="btn btn-teal js-wa" data-office="kochi" data-msg="Hello HYYWA, I need help with medical treatment in Kerala. I will send my reports.">Send my reports</a>
+</nav>
 
 <main>
 <section class="page-hero has-video">
   <!-- Video moved from the homepage: Mikhail Nilov on Pexels (free licence) -->
   <div class="hero-video" aria-hidden="true">
-    <video autoplay muted loop playsinline preload="metadata" poster="assets/video/hero-poster.jpg">
+    <video muted loop playsinline preload="none" poster="assets/video/hero-poster.jpg">
       <source src="assets/video/hero-720.mp4" type="video/mp4" media="(max-width: 800px)">
       <source src="assets/video/hero-1080.mp4" type="video/mp4">
       <source src="assets/video/hero-1080.webm" type="video/webm">
     </video>
   </div>
   <!-- CHANGE IMAGE: Maldives page hero -->
-  <div class="hero-bg"><img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=2000&q=75&auto=format&fit=crop" alt="Overwater villas in a clear turquoise Maldives lagoon" fetchpriority="high"></div>
+  <div class="hero-bg"><img data-full src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=1400&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=640&q=75&auto=format&fit=crop 640w, https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=960&q=75&auto=format&fit=crop 960w, https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=1400&q=75&auto=format&fit=crop 1400w, https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=2000&q=75&auto=format&fit=crop 2000w" sizes="100vw" alt="Overwater villas in a clear turquoise Maldives lagoon" fetchpriority="high"></div>
   <div class="container">
     <ol class="crumbs"><li><a href="index.html">Home</a></li><li aria-current="page">Maldives Holiday Packages</li></ol>
     <span class="eyebrow">Maldives Holiday Packages</span>
@@ -88,35 +151,35 @@
     </div>
     <div class="grid grid-4">
       <article class="card reveal">
-        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=900&q=75&auto=format&fit=crop" alt="Luxury resort pool at sunset"><span class="card-tag">Luxury</span></div>
+        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=900&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=480&q=75&auto=format&fit=crop 480w, https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&q=75&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=900&q=75&auto=format&fit=crop 900w" sizes="(min-width:1000px) 50vw, 94vw" alt="Luxury resort pool at sunset"><span class="card-tag">Luxury</span></div>
         <div class="card-body"><h3>Luxury Resort Packages</h3><p>Handpicked five-star resorts with overwater villas, fine dining and spa time, all arranged for you.</p><a href="contact.html?interest=Maldives+-+Luxury+resort" class="card-link">Enquire now <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
       </article>
       <article class="card reveal">
-        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1540202404-a2f29016b523?w=900&q=75&auto=format&fit=crop" alt="Aerial view of a private island"><span class="card-tag">Exclusive</span></div>
+        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1540202404-a2f29016b523?w=900&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1540202404-a2f29016b523?w=480&q=75&auto=format&fit=crop 480w, https://images.unsplash.com/photo-1540202404-a2f29016b523?w=800&q=75&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1540202404-a2f29016b523?w=900&q=75&auto=format&fit=crop 900w" sizes="(min-width:1000px) 50vw, 94vw" alt="Aerial view of a private island"><span class="card-tag">Exclusive</span></div>
         <div class="card-body"><h3>Private Island &amp; Exclusive Stays</h3><p>Secluded islands and exclusive resorts where the beach feels like it is yours alone.</p><a href="contact.html?interest=Maldives+-+Private+island" class="card-link">Enquire now <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
       </article>
       <article class="card reveal">
-        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?w=900&q=75&auto=format&fit=crop" alt="Floating breakfast in a pool"><span class="card-tag">Couples &amp; Families</span></div>
+        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?w=900&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?w=480&q=75&auto=format&fit=crop 480w, https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?w=800&q=75&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?w=900&q=75&auto=format&fit=crop 900w" sizes="(min-width:1000px) 50vw, 94vw" alt="Floating breakfast in a pool"><span class="card-tag">Couples &amp; Families</span></div>
         <div class="card-body"><h3>Honeymoon &amp; Family Packages</h3><p>Floating breakfasts and beach dinners for couples; kids' clubs and family villas for everyone else.</p><a href="contact.html?interest=Maldives+-+Honeymoon+or+Family" class="card-link">Enquire now <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
       </article>
       <article class="card reveal">
-        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1590523741831-ab7e8b8f9c7f?w=900&q=75&auto=format&fit=crop" alt="Palm trees on a local island beach"><span class="card-tag">Local Islands</span></div>
+        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1590523741831-ab7e8b8f9c7f?w=900&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1590523741831-ab7e8b8f9c7f?w=480&q=75&auto=format&fit=crop 480w, https://images.unsplash.com/photo-1590523741831-ab7e8b8f9c7f?w=800&q=75&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1590523741831-ab7e8b8f9c7f?w=900&q=75&auto=format&fit=crop 900w" sizes="(min-width:1000px) 50vw, 94vw" alt="Palm trees on a local island beach"><span class="card-tag">Local Islands</span></div>
         <div class="card-body"><h3>Local Island Holidays</h3><p>Thoddoo and nearby islands: friendly guesthouses, bikini beaches, fruit farms and great value.</p><a href="contact.html?interest=Maldives+-+Local+island+(Thoddoo)" class="card-link">Enquire now <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
       </article>
       <article class="card reveal">
-        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=900&q=75&auto=format&fit=crop" alt="Resort lounge and pool deck"><span class="card-tag">Groups</span></div>
+        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=900&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=480&q=75&auto=format&fit=crop 480w, https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=75&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1566073771259-6a8506099945?w=900&q=75&auto=format&fit=crop 900w" sizes="(min-width:1000px) 50vw, 94vw" alt="Resort lounge and pool deck"><span class="card-tag">Groups</span></div>
         <div class="card-body"><h3>Corporate Retreats &amp; Events</h3><p>Team getaways, incentive trips and small conferences, with venues and activities sorted.</p><a href="contact.html?interest=Maldives+-+Corporate+retreat" class="card-link">Enquire now <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
       </article>
       <article class="card reveal">
-        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=900&q=75&auto=format&fit=crop" alt="Scuba diver with a school of fish"><span class="card-tag">Add-on</span></div>
+        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=900&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=480&q=75&auto=format&fit=crop 480w, https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=75&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=900&q=75&auto=format&fit=crop 900w" sizes="(min-width:1000px) 50vw, 94vw" alt="Scuba diver with a school of fish"><span class="card-tag">Add-on</span></div>
         <div class="card-body"><h3>Diving &amp; Water Sports</h3><p>Snorkelling, scuba dives, dolphin cruises, sandbank picnics and jet skis for any package.</p><a href="contact.html?interest=Maldives+-+Diving+and+water+sports" class="card-link">Enquire now <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
       </article>
       <article class="card reveal">
-        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1512100356356-de1b84283e18?w=900&q=75&auto=format&fit=crop" alt="Seaplane next to a tropical island"><span class="card-tag">Transfers</span></div>
+        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1512100356356-de1b84283e18?w=900&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1512100356356-de1b84283e18?w=480&q=75&auto=format&fit=crop 480w, https://images.unsplash.com/photo-1512100356356-de1b84283e18?w=800&q=75&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1512100356356-de1b84283e18?w=900&q=75&auto=format&fit=crop 900w" sizes="(min-width:1000px) 50vw, 94vw" alt="Seaplane next to a tropical island"><span class="card-tag">Transfers</span></div>
         <div class="card-body"><h3>Airport &amp; Speedboat Transfers</h3><p>Meet and greet at Velana Airport, then speedboat, seaplane or domestic flight to your island.</p><a href="contact.html?interest=Maldives+-+Transfers" class="card-link">Enquire now <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
       </article>
       <article class="card reveal">
-        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?w=900&q=75&auto=format&fit=crop" alt="Wooden jetty leading to water villas"><span class="card-tag">Twin Centre</span></div>
+        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?w=900&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?w=480&q=75&auto=format&fit=crop 480w, https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?w=800&q=75&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?w=900&q=75&auto=format&fit=crop 900w" sizes="(min-width:1000px) 50vw, 94vw" alt="Wooden jetty leading to water villas"><span class="card-tag">Twin Centre</span></div>
         <div class="card-body"><h3>Maldives + Kerala</h3><p>Combine island days with Kerala's backwaters and hills. Short direct flights link the two.</p><a href="itineraries.html#combo" class="card-link">See the itinerary <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
       </article>
     </div>
@@ -142,7 +205,7 @@
 
 <section>
   <div class="container split">
-    <div class="reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1100&q=75&auto=format&fit=crop" alt="Calm tropical beach at sunrise"></div>
+    <div class="reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1100&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=480&q=75&auto=format&fit=crop 480w, https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=75&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1100&q=75&auto=format&fit=crop 1100w" sizes="(min-width:1000px) 50vw, 94vw" alt="Calm tropical beach at sunrise"></div>
     <div class="reveal">
       <span class="eyebrow">Thoddoo &amp; Local Islands</span>
       <h2>The Maldives Without the Resort Price Tag</h2>
@@ -161,7 +224,7 @@
 <!-- ============ MOVED FROM THE HOMEPAGE ============ -->
 <section class="alt">
   <div class="container split rev">
-    <div class="reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?w=1100&q=75&auto=format&fit=crop" alt="Floating breakfast in a Maldives resort pool"></div>
+    <div class="reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?w=1100&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?w=480&q=75&auto=format&fit=crop 480w, https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?w=800&q=75&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?w=1100&q=75&auto=format&fit=crop 1100w" sizes="(min-width:1000px) 50vw, 94vw" alt="Floating breakfast in a Maldives resort pool"></div>
     <div class="reveal">
       <span class="eyebrow">Maldives Branch</span>
       <h2>Your Maldives, Your Way</h2>
@@ -179,11 +242,11 @@
     <div class="section-head reveal"><span class="eyebrow">Sample Itineraries</span><h2>Ready-Made Ideas, Made to Measure</h2><p>Every plan can be changed to fit your dates, budget and pace. Prices are shared on request.</p></div>
     <div class="grid grid-2">
       <article class="card teaser reveal">
-        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=800&q=75&auto=format&fit=crop" alt="Maldives water villas"></div>
+        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=800&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=480&q=75&auto=format&fit=crop 480w, https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=800&q=75&auto=format&fit=crop 800w" sizes="(min-width:1000px) 50vw, 94vw" alt="Maldives water villas"></div>
         <div class="card-body"><span class="meta">5 nights &middot; Maldives</span><h3>Maldives Honeymoon Escape</h3><p>Beach and water villas, a sandbank picnic and a sunset dolphin cruise.</p><a href="itineraries.html#honeymoon" class="card-link">View day by day <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
       </article>
       <article class="card teaser reveal">
-        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?w=800&q=75&auto=format&fit=crop" alt="Waves on a white Maldives beach from above"></div>
+        <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?w=800&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?w=480&q=75&auto=format&fit=crop 480w, https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?w=800&q=75&auto=format&fit=crop 800w" sizes="(min-width:1000px) 50vw, 94vw" alt="Waves on a white Maldives beach from above"></div>
         <div class="card-body"><span class="meta">9 nights &middot; Twin centre</span><h3>Kerala + Maldives</h3><p>Tea hills and backwaters first, then four nights of island time.</p><a href="itineraries.html#combo" class="card-link">View day by day <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
       </article>
     </div>
@@ -290,7 +353,7 @@
 <button class="wa-float" id="waFloat" aria-label="Chat on WhatsApp"><svg><use href="#i-wa"/></svg></button>
 
 <nav class="mbar" aria-label="Quick actions"><a href="#" class="js-wa" data-office="maldives" data-msg="Hello HYYWA, I would like to plan a trip."><svg><use href="#i-wa"/></svg>WhatsApp</a><a href="#" class="js-wa" data-office="kochi" data-msg="Hello HYYWA, I need help with medical treatment in Kerala. I will send my reports."><svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v5h6M16 13H8M16 17H8M10 9H8"/></svg>Send reports</a><a href="patient-profile.html"><svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>My profile</a></nav>
-<script src="assets/script.js"></script>
-<script src="assets/hyywa.js"></script>
+<script src="assets/script.js?v=3"></script>
+<script src="assets/hyywa.js?v=3"></script>
 </body>
 </html>

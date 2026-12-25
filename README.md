@@ -15,7 +15,7 @@ Ayurveda, Sample Itineraries, Plan My Trip, Hospitality Solutions (partners.html
 ## Edit
 - Phone numbers: `assets/script.js` (CONFIG) and `assets/hyywa.js` (NUM) – Kochi +91 92923 60733, Maldives +960 736 0733, Oman +968 9489 2023, Bangalore +91 90619 72768.
 - Design: `assets/style.css` (original) and `assets/hyywa.css` (new additions).
-- Medical homepage, patient guides and profile styles: `assets/care.css`.
+- Medical homepage, patient guides and profile styles: `assets/site.css` (all styles in one file).
 - Travel profile: `assets/profile.js`. It saves only in the visitor's own browser. Never store patient data in this repository, because it is public.
 - New features: `assets/hyywa.js` (trip planner, hospital filter, checklist, office clocks, enquiry forms).
 - Photos are free Unsplash images; search for "CHANGE IMAGE" in the .html files to swap them for your own.
