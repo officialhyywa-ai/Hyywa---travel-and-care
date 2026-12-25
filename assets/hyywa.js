@@ -3,15 +3,25 @@
   const NUM = { maldives: '9607360733', kochi: '919292360733', oman: '96894892023', bangalore: '919061972768' };
   const store = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
 
-  // Dropdowns: highlight the group of the current page; tap to open on touch screens
+  // Top menu: opens on click, closes with Escape or a click elsewhere
   const page = document.body.dataset.page;
-  document.querySelectorAll('.has-drop').forEach(li => {
-    if (li.querySelector('[data-nav="' + page + '"]')) li.classList.add('active-group');
-    const btn = li.querySelector('.drop-btn');
-    btn.addEventListener('click', e => { e.stopPropagation(); const o = li.classList.toggle('open'); btn.setAttribute('aria-expanded', o); document.querySelectorAll('.has-drop').forEach(x => { if (x !== li) x.classList.remove('open'); }); });
+  const menus = [...document.querySelectorAll('.has-menu')];
+  const setMenu = (li, open) => { li.classList.toggle('open', open); li.querySelector('.menu-tab').setAttribute('aria-expanded', open); };
+  menus.forEach(li => {
+    if (li.querySelector('[data-nav="' + page + '"]')) li.classList.add('current');
+    li.querySelector('.menu-tab').addEventListener('click', e => { e.stopPropagation(); const o = !li.classList.contains('open'); menus.forEach(x => setMenu(x, x === li && o)); });
   });
-  document.addEventListener('click', () => document.querySelectorAll('.has-drop.open').forEach(x => x.classList.remove('open')));
+  document.addEventListener('click', () => menus.forEach(x => setMenu(x, false)));
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    const li = menus.find(x => x.classList.contains('open')); if (li) { setMenu(li, false); li.querySelector('.menu-tab').focus(); }
+    if (document.body.classList.contains('menu-open')) { const b = document.getElementById('menuBtn'); b.click(); b.focus(); }
+  });
+  document.querySelectorAll('#mobileMenu details').forEach(d => { if (d.querySelector('[data-nav="' + page + '"]')) d.open = true; });
 
+  // Holiday video: starts after the page has loaded, on larger screens only
+  const vid = document.querySelector('.hero-video video');
+  if (vid && innerWidth >= 1000 && !matchMedia('(prefers-reduced-motion: reduce)').matches && !(navigator.connection && navigator.connection.saveData)) addEventListener('load', () => vid.play().catch(() => {}));
   // Filters (hospitals by city)
   document.querySelectorAll('.filters').forEach(bar => bar.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
