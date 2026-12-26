@@ -6,7 +6,7 @@ Website for **hyywa.com**. HYYWA has three divisions: **Hyywa Holidays** (Maldiv
 - Logo: round emblem + "HYYWA" + "Every Journey Matters" The emblem is drawn as SVG (`logo-mark` symbol in every page, also `assets/logo-icon.svg` and `assets/favicon.svg`); the wordmark is live text styled in `assets/pro.css` (`.hy-brand`).
 - Original logo artwork from the client: `assets/brand/hyywa-logo-light.jpg` and `assets/brand/hyywa-logo-dark.jpg`.
 - Colours (top of `assets/pro.css`): emerald green `#0a4a3d`, deep emerald `#04332b` (footer), antique gold `#b08a3e`, cream `#fbf7ee`.
-- Four offices: Kochi, Bangalore, Maldives (Thoddoo) and Oman.
+- Four offices: Malé, Kochi, Bangalore and Muscat.
 
 ## Pages
 Home (medical travel), Maldivian Patients, Gulf Patients, My Profile, Maldives, Kerala Tours, Kerala Backwaters, Munnar, India Tours, Medical Travel (Hyywa MedCare),
