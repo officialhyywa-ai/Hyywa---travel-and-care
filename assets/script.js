@@ -88,7 +88,7 @@ if (form) form.addEventListener("submit", e => {
     return;
   }
   const choice = form.interest.value;
-  const office = /^Oman/.test(choice) ? "oman" : /^(Maldives|Itinerary - (Maldives|Thoddoo))/.test(choice) ? "maldives" : "kochi";
+  const office = /^Oman/.test(choice) ? "oman" : /^(Maldives|Hyywa Holidays|Itinerary - (Maldives|Thoddoo))/.test(choice) ? "maldives" : "kochi";
   const lines = [
     "Hello Hyywa, I would like to make an enquiry.",
     "",
