@@ -117,3 +117,5 @@ body[data-page=prepare] .page-hero .hero-bg img.half{object-position:50% 20%!imp
 .wc-grid.three{grid-template-columns:repeat(3,1fr)}
 .hm-why-pic{height:280px;margin-top:8px}
 }
+/* ayurveda treatments */
+.ayt{display:grid;gap:18px;grid-template-columns:1fr}.ayt-c{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}.ayt-c img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.ayt-c>div{padding:20px 22px 24px}.ayt-c h3{margin:0 0 6px}.ayt-c p{margin:0;color:var(--muted)}.ayt-more{display:grid;gap:18px;margin:28px 0 0}.ayt-more dt{font-weight:600;color:#7d5a14;margin:0 0 4px}.ayt-more dd{margin:0;color:var(--muted)}#treatments .hl-note{margin-top:26px}@media(min-width:640px){.ayt{grid-template-columns:1fr 1fr}}@media(min-width:1000px){.ayt{grid-template-columns:repeat(3,1fr);gap:24px}.ayt-more{grid-template-columns:repeat(3,1fr);gap:24px}}
