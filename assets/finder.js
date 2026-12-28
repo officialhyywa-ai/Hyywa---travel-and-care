@@ -24,5 +24,15 @@
   [city, need, pay].forEach(s => s.addEventListener('change', () => { filter(); choose(); }));
   boxes.forEach(b => b.addEventListener('change', choose));
   get('hfClear').addEventListener('click', () => { boxes.forEach(b => { b.checked = false; }); choose(); city.focus(); });
+  /* On phones each card shows the main facts first; the button opens the rest. */
+  cards.forEach(c => {
+    const rest = [...c.querySelectorAll('dl div')].filter(d => !['Treatments', 'From airport'].includes(d.querySelector('dt').textContent.trim()));
+    if (!rest.length) return;
+    rest.forEach(d => d.classList.add('x'));
+    const b = document.createElement('button'), name = c.querySelector('h3').textContent;
+    b.type = 'button'; b.className = 'hf-extra'; b.textContent = 'More details'; b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-label', 'More details about ' + name);
+    b.addEventListener('click', () => { const on = c.classList.toggle('open'); b.textContent = on ? 'Fewer details' : 'More details'; b.setAttribute('aria-expanded', on); b.setAttribute('aria-label', b.textContent + ' about ' + name); });
+    c.querySelector('dl').after(b);
+  });
   filter(); choose();
 })();

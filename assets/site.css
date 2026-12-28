@@ -119,3 +119,56 @@ body[data-page=prepare] .page-hero .hero-bg img.half{object-position:50% 20%!imp
 }
 /* ayurveda treatments */
 .ayt{display:grid;gap:18px;grid-template-columns:1fr}.ayt-c{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}.ayt-c img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.ayt-c>div{padding:20px 22px 24px}.ayt-c h3{margin:0 0 6px}.ayt-c p{margin:0;color:var(--muted)}.ayt-more{display:grid;gap:18px;margin:28px 0 0}.ayt-more dt{font-weight:600;color:#7d5a14;margin:0 0 4px}.ayt-more dd{margin:0;color:var(--muted)}#treatments .hl-note{margin-top:26px}@media(min-width:640px){.ayt{grid-template-columns:1fr 1fr}}@media(min-width:1000px){.ayt{grid-template-columns:repeat(3,1fr);gap:24px}.ayt-more{grid-template-columns:repeat(3,1fr);gap:24px}}
+/* hyywa name and phone */
+.header .hy-brand{gap:11px}
+.header .hy-wm{height:17.5px;color:#0a4a3d}
+.header .hy-emblem,.header.scrolled .hy-emblem{width:42px;height:42px}
+.header .hy-tag,.header.scrolled .hy-tag{font-size:7.95px;font-weight:600!important;letter-spacing:.09em!important;margin-top:6px;color:#7d5f22}
+footer.ft .hy-wm{height:21px}
+footer.ft .hy-emblem{width:50px;height:50px}
+footer.ft .hy-tag{font-size:9.55px;font-weight:600!important;letter-spacing:.09em!important;margin-top:7px}
+.avs figure img{object-position:50% 50%}
+.ayt-c img[src*="1789182249805"]{object-position:50% 0}
+@media(max-width:999px){body.pg-ayur .page-hero .hero-bg img{object-position:86% 50%!important}}
+.ayt-c img{height:auto;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hf-extra{display:none}
+.hf-foot .card-link{margin:0}
+@media(max-width:640px){
+.header .hy-wm{height:16.5px}
+.header .hy-emblem,.header.scrolled .hy-emblem{width:39px;height:39px}
+.header .hy-tag,.header.scrolled .hy-tag{font-size:7.5px;margin-top:5.5px}
+.header .hy-brand{gap:10px}
+/* homepage */
+.hm>section:not(.hm-hero):not(.hm-end){padding-top:46px!important;padding-bottom:46px!important}
+.hm .hm-hero .hm-btns{grid-template-columns:1fr!important}
+.hm .hm-hero .hm-btns .btn{min-height:52px;font-size:1rem}
+.hm-from figure{height:172px}
+.hm-from figure img{width:100%;height:100%;object-fit:cover}
+.hm-from-in{padding:46px 20px 20px!important}
+.hm-from .hm-facts div{display:grid!important;grid-template-columns:86px 1fr;gap:12px;padding:11px 0!important;align-items:start}
+.hm-from .hm-facts dt,.hm-from .hm-facts dd{margin:0!important;font-size:.95rem;line-height:1.45}
+.hm-from .hm-btns{grid-template-columns:1fr!important;gap:10px}
+.hm .hm-road li:not(.pic){padding:13px 0 13px 54px}
+.hm-why-pic{height:210px}
+.hm .hm-end{padding:64px 0!important}
+/* swipe rows */
+.ayt,.wc-grid.three{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:4px 20px 16px;scroll-padding:0 20px;scrollbar-width:none}
+.ayt::-webkit-scrollbar,.wc-grid.three::-webkit-scrollbar{display:none}
+.ayt{align-items:stretch}
+.ayt>*,.wc-grid.three>*{flex:0 0 82%;scroll-snap-align:start}
+.wc-grid.three{margin-top:16px}
+.wc-grid.three .wc-card{padding:20px}
+.ayt-c>div{padding:16px 18px 20px}
+body.pg-ayur .alt .grid-4{grid-template-columns:1fr 1fr;gap:12px}
+body.pg-ayur .alt .grid-4 .why-item{padding:18px 16px}
+/* hospital cards */
+.hf-card{padding:20px}
+.hf-card dl{margin-top:12px}
+.hf-card dl div{grid-template-columns:96px 1fr;font-size:.96rem;line-height:1.45}
+.hf-card:not(.open) dl div.x{display:none}
+.hf-extra{display:block;width:100%;min-height:44px;margin-top:4px;padding:0;background:none;border:0;border-top:1px solid var(--rule);text-align:left;font:inherit;font-weight:600;color:var(--teal);cursor:pointer}
+.hf-foot{padding-top:8px;border-top:1px solid var(--rule)}
+.hf-foot .card-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border-radius:99px;background:var(--turq-50);color:var(--teal-900);text-decoration:none}
+/* closing boxes */
+.cta-band .btn{white-space:nowrap;padding-left:16px;padding-right:16px}
+}
