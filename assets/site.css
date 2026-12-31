@@ -193,3 +193,35 @@ body.pg-ayur .alt .grid-4 .why-item{padding:18px 16px}
 .card-img img[src*="14558557"]{object-position:50% 30%}
 /* Pages with a doctor or patient at the top: the slow zoom-in starts from the top edge, so heads are never trimmed while the page loads */
 .doc-hero .hero-bg img{transform-origin:50% 0}
+
+/* Office contacts cards, Dec 2026: premium look, tap-to-WhatsApp pill */
+.ft-off{gap:18px}
+.ft-off li{position:relative;overflow:hidden;padding:30px 24px 22px;border:1px solid #ece3d1;border-radius:20px;background:linear-gradient(180deg,#fff 0,#fffdf8 100%);box-shadow:0 1px 2px rgba(4,51,43,.04),0 12px 30px rgba(4,51,43,.06);gap:4px;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.ft-off li::before{content:"";position:absolute;top:0;left:24px;right:24px;height:3px;border-radius:0 0 3px 3px;background:linear-gradient(90deg,#b08a3e,#e2c587 55%,#b08a3e)}
+.ft-off li::after{content:"";position:absolute;top:24px;right:22px;width:38px;height:38px;border-radius:50%;background:#eef5f0 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230a4a3d' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z'/%3E%3Ccircle cx='12' cy='9.5' r='2.5'/%3E%3C/svg%3E") center/20px no-repeat;box-shadow:inset 0 0 0 1px #dbe9e0}
+.ft-off li:hover{transform:translateY(-3px);border-color:#e2c587;box-shadow:0 2px 6px rgba(4,51,43,.05),0 20px 40px rgba(4,51,43,.10)}
+.ft-off b{font-size:1.22rem;font-weight:700;letter-spacing:-.01em;padding-right:48px}
+.ft-off span{font-size:.95rem;color:#6a6a60;padding-right:48px}
+.ft .ft-off a{justify-content:flex-start;gap:10px;margin-top:16px;min-height:48px;padding:0 16px;border-radius:999px;background:#eef6f0;box-shadow:inset 0 0 0 1px #d3e8da;color:#0a4a3d;font-size:1rem;font-weight:700;font-variant-numeric:tabular-nums;transition:background .2s,color .2s,box-shadow .2s}
+.ft .ft-off a::after{content:"";width:7px;height:7px;margin-left:auto;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg);opacity:.55;flex:none}
+.ft .ft-off a:hover,.ft .ft-off a:focus-visible{background:#12813f;color:#fff;box-shadow:none}
+.ft .ft-off a:hover svg,.ft .ft-off a:focus-visible svg{color:#fff}
+.ft-off a svg{width:20px;height:20px}
+@media (min-width:760px) and (max-width:1099px){.ft-off{gap:16px}}
+@media (max-width:759px){
+  .ft-off li{padding:24px 16px 16px;border-radius:18px}
+  .ft-off li::before{left:16px;right:16px}
+  .ft-off li::after{top:18px;right:14px;width:32px;height:32px;background-size:17px}
+  .ft-off b{font-size:1.08rem;padding-right:40px}
+  .ft-off span{font-size:.9rem;padding-right:40px}
+  .ft .ft-off a{margin-top:12px;min-height:44px;padding:0 12px;gap:7px;font-size:.92rem}
+}
+@media (max-width:559px){
+  .ft-off{grid-template-columns:1fr;gap:12px}
+  .ft-off li{grid-template-columns:1fr auto;column-gap:12px;align-items:center;padding:20px 16px 16px}
+  .ft-off li::after{display:none}
+  .ft-off b,.ft-off span{grid-column:1;padding-right:0}
+  .ft .ft-off a{grid-column:2;grid-row:1/span 2;margin-top:0;align-self:center}
+  .ft .ft-off a::after{display:none}
+}
+@media (prefers-reduced-motion:reduce){.ft-off li,.ft .ft-off a{transition:none}.ft-off li:hover{transform:none}}
