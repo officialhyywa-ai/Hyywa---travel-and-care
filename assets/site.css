@@ -172,3 +172,25 @@ body.pg-ayur .alt .grid-4 .why-item{padding:18px 16px}
 /* closing boxes */
 .cta-band .btn{white-space:nowrap;padding-left:16px;padding-right:16px}
 }
+
+/* Photo framing, Dec 2026: keep faces and people inside the frame on phones and computers */
+/* Home, "Your journey": doctor checking a patient. Keep both faces in view */
+.hm-road .pic img[src*="7659572"]{object-position:80% 30%}
+@media (max-width:639px){
+  .hm-road .pic{height:auto;aspect-ratio:3/2}
+  .hm-road .pic img{height:auto;aspect-ratio:3/2}
+  .hm-road .pic img[src*="7659572"]{object-position:50% 50%}
+}
+/* Home, "Care for the whole family": mother and child. Show the whole photo on phones and tablets */
+.hm-why-pic img[src*="1611066028607"]{object-position:100% 30%}
+@media (max-width:999px){
+  .hm-why-pic{height:auto;aspect-ratio:3/2}
+  .hm-why-pic img{height:auto;aspect-ratio:3/2}
+}
+/* Home, "Rest a little": keep the mosque domes and minarets in frame */
+.hm-rest-grid img[src*="1591620263253"]{object-position:50% 0}
+/* Medical travel page: the "Medical" label no longer covers the patient's face */
+.card-img:has(img[src*="7659568"]) .card-tag{left:auto;right:14px}
+.card-img img[src*="7659568"]{object-position:50% 0}
+/* Pages with a doctor or patient at the top: the slow zoom-in starts from the top edge, so heads are never trimmed while the page loads */
+.doc-hero .hero-bg img{transform-origin:50% 0}
